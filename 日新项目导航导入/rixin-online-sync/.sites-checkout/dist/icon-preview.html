@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>日新 · 板块图标预览</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #302849;
+      --violet: #706397;
+      --lilac: #b5a8c6;
+      --paper: #fff4c7;
+      --pink: #ffa8b9;
+      font-family: "Microsoft YaHei", sans-serif;
+      color: #f4eff6;
+      background: #302f42;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(860px, 100%); margin: 9vh auto; padding: 0 24px; }
+    h1 { font-size: 24px; font-weight: 600; margin: 0 0 28px; }
+    .sheet { border-radius: 18px; background: #4b4c62; }
+    .references { display: flex; align-items: center; gap: 16px; padding: 18px 28px; border-bottom: 1px solid #ffffff24; }
+    .references span { font-size: 13px; color: #e0dbe6; margin-right: 4px; }
+    .reference { width: 36px; height: 36px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); padding: 28px 14px; gap: 22px 0; }
+    figure { display: grid; justify-items: center; margin: 0; gap: 12px; }
+    figure img { display: block; width: 58px; height: 58px; }
+    figcaption { font-size: 13px; }
+    .ink { fill: var(--ink); }
+    .violet { fill: var(--violet); }
+    .lilac { fill: var(--lilac); }
+    .paper { fill: var(--paper); }
+    .pink { fill: var(--pink); }
+    .record { position: relative; height: 46px; width: 46px; display: grid; place-items: center; border-radius: 50%; background: #433b6dc7; border: 1px solid #ffffff6b; }
+    .disc { width: 25px; height: 25px; border-radius: 50%; border: 2px solid #fff4c7e6; background: repeating-radial-gradient(circle, #fff4c72e 0 1px, transparent 1px 4px), radial-gradient(circle, var(--paper) 0 2px, var(--violet) 2.5px 4px, var(--ink) 4.5px); }
+    .note { position: absolute; width: 18px; height: 27px; left: calc(50% + 4px); bottom: calc(50% + 2px); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>五个板块图标预览</h1>
+    <div class="sheet">
+      <div class="references">
+        <span>底部图标对照</span>
+        <svg class="reference" viewBox="0 0 32 32" role="img" aria-label="笔记本">
+          <rect x="5" y="3" width="22" height="26" rx="3" class="ink" stroke="#fff4c7" stroke-width="1.8"/>
+          <path d="M10 4v20" stroke="#706397" stroke-width="2"/>
+          <path d="M8 24.5h18v3H8a1.5 1.5 0 0 1 0-3Z" class="paper"/>
+          <path d="M19 4h4v8l-2-1.6-2 1.6Z" class="pink"/>
+          <path d="M13 16h9m-9 3h6" stroke="#b5a8c6" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <div class="record" role="img" aria-label="唱片和音符">
+          <div class="disc"></div>
+          <svg class="note pink" viewBox="22 21 45 67" aria-hidden="true">
+            <path d="M47 22H51C51 35 65 39 65 51V63C61 54 55 51 51 44V73C51 81 42 87 33 87C26 87 22 83 23.5 77C25.5 68 39 62 47 66.5Z"/>
+          </svg>
+        </div>
+      </div>
+      <section class="grid" aria-label="板块图标">
+        <figure>
+          <img src="./assets/topic-icons/humanities.svg" alt="">
+          <figcaption>人文</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/topic-icons/social-sciences.svg" alt="">
+          <figcaption>社会科学</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/topic-icons/natural-sciences.svg" alt="">
+          <figcaption>自然科学</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/topic-icons/technology.svg" alt="">
+          <figcaption>科技与社会</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/topic-icons/life-culture.svg" alt="">
+          <figcaption>文化生活</figcaption>
+        </figure>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
+

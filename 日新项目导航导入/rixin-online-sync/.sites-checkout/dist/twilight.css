@@ -1,0 +1,12 @@
+:root {
+  --horizon-color: #34496c;
+}
+.twilight {
+  --sky-position: calc(100% - 100% * var(--sky-lift, 1));
+  /* The approved card is 1090 rows high; each camera view spans 384 rows. */
+  background: var(--horizon-color) url("./assets/twilight-sky.png") center var(--sky-position) / 100% calc(100% * 1090 / 384) no-repeat;
+}
+.twilight.courtyard {
+  --horizon-color: #652e37;
+  --sky-lift: 0;
+}
