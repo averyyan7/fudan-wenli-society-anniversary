@@ -1,0 +1,122 @@
+[
+  {
+    "id": "032",
+    "width": 810,
+    "height": 1500,
+    "titleSize": "38px",
+    "titleBottom": 327.65625,
+    "leadTop": 406.609375,
+    "bodyFull": true,
+    "footerTextBottom": 1212.875,
+    "qrTop": 1248,
+    "labelBottom": 1384,
+    "color": "rgb(232, 232, 232)",
+    "fonts": {
+      ".share-card__title": [
+        {
+          "family": "Source Han Serif CN VF",
+          "postScriptName": "SourceHanSerifCNVF-ExtraLight",
+          "custom": true
+        }
+      ],
+      ".share-card__body": [
+        {
+          "family": "STFangsong",
+          "postScriptName": "STFangsong",
+          "custom": true
+        }
+      ],
+      ".share-card__intro": [
+        {
+          "family": "Source Han Serif CN VF",
+          "postScriptName": "SourceHanSerifCNVF-ExtraLight",
+          "custom": true
+        }
+      ]
+    },
+    "png": [
+      1080,
+      2000
+    ]
+  },
+  {
+    "id": "115",
+    "width": 810,
+    "height": 2331,
+    "titleSize": "46px",
+    "titleBottom": 370.53125,
+    "leadTop": 490.609375,
+    "bodyFull": true,
+    "footerTextBottom": 2044.125,
+    "qrTop": 2079.25,
+    "labelBottom": 2215.25,
+    "color": "rgb(232, 232, 232)",
+    "fonts": {
+      ".share-card__title": [
+        {
+          "family": "Source Han Serif CN VF",
+          "postScriptName": "SourceHanSerifCNVF-ExtraLight",
+          "custom": true
+        }
+      ],
+      ".share-card__body": [
+        {
+          "family": "STFangsong",
+          "postScriptName": "STFangsong",
+          "custom": true
+        }
+      ],
+      ".share-card__intro": [
+        {
+          "family": "Source Han Serif CN VF",
+          "postScriptName": "SourceHanSerifCNVF-ExtraLight",
+          "custom": true
+        }
+      ]
+    },
+    "png": [
+      1080,
+      3109
+    ]
+  },
+  {
+    "id": "056",
+    "width": 810,
+    "height": 14536,
+    "titleSize": "38px",
+    "titleBottom": 351.65625,
+    "leadTop": 490.609375,
+    "bodyFull": true,
+    "footerTextBottom": 14249,
+    "qrTop": 14284.125,
+    "labelBottom": 14420.125,
+    "color": "rgb(232, 232, 232)",
+    "fonts": {
+      ".share-card__title": [
+        {
+          "family": "Source Han Serif CN VF",
+          "postScriptName": "SourceHanSerifCNVF-ExtraLight",
+          "custom": true
+        }
+      ],
+      ".share-card__body": [
+        {
+          "family": "STFangsong",
+          "postScriptName": "STFangsong",
+          "custom": true
+        }
+      ],
+      ".share-card__intro": [
+        {
+          "family": "Source Han Serif CN VF",
+          "postScriptName": "SourceHanSerifCNVF-ExtraLight",
+          "custom": true
+        }
+      ]
+    },
+    "png": [
+      1080,
+      19381
+    ]
+  }
+]
