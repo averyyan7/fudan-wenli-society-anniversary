@@ -1,0 +1,136 @@
+{
+  "checks": [
+    {
+      "time": 3,
+      "title": "在文理学社，日新已经发生了很久。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 12,
+      "title": "让曾经发生的思考，不再被遗忘。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 21,
+      "title": "我们的日新宇宙",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 38,
+      "title": "日常的分享，慢慢成为一片星空。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 45,
+      "title": "我们的灵感从哪里来？",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 55,
+      "title": "不同的好奇，彼此相邻。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 62,
+      "title": "还有这些意想不到的小世界。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 65,
+      "title": "还有这些意想不到的小世界。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 68,
+      "title": "还有这些意想不到的小世界。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 71,
+      "title": "还有这些意想不到的小世界。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 74,
+      "title": "还有这些意想不到的小世界。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 82,
+      "title": "这两种好奇，来自同一份署名。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 97,
+      "title": "在竞争的规则之外，还有别的路吗？",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 115,
+      "title": "一个人的疑问，遇见另一个人的视角。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 130,
+      "title": "同一个主题，也会长出新的问题。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 138,
+      "title": "重新阅读，仍然与我们有关。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 145,
+      "title": "重新阅读，仍然与我们有关。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 153,
+      "title": "我们也保存了，仍然想知道的事。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 162,
+      "title": "在每一条分享的背后，也有人在撑起整个交流空间。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 170,
+      "title": "谢谢，让思考有了相遇的地方。",
+      "overflow": false,
+      "renderer": "three.js"
+    },
+    {
+      "time": 179,
+      "title": "让思考不再无声",
+      "overflow": false,
+      "renderer": "three.js"
+    }
+  ],
+  "errors": [],
+  "deterministic": true,
+  "pause": true,
+  "chapterJump": true,
+  "presentationMode": true,
+  "mobileViewport": "390x844"
+}

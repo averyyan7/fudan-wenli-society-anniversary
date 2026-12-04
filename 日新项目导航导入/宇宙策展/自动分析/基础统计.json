@@ -1,0 +1,18 @@
+{
+  "raw_records": 153,
+  "provisional_unique": 151,
+  "raw_author_strings": 143,
+  "clean_author_strings": 143,
+  "nonspace_body_characters": 137447,
+  "han_characters": 115655,
+  "dated_records": 150,
+  "table_matched": 149,
+  "doc_count": 157,
+  "collection_rows_with_titles": 194,
+  "missing_fields": {
+    "title": 0,
+    "author": 0,
+    "date": 1,
+    "content": 0
+  }
+}

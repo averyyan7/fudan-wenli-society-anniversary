@@ -1,0 +1,1037 @@
+[
+  {
+    "path": "check-inline-1.js",
+    "bytes": 433,
+    "sha256": "66fdd735970e1281ab73db1ef85aa98518b63a2a391d80fdec0dfba3b761b29d"
+  },
+  {
+    "path": "check-inline-4.js",
+    "bytes": 635619,
+    "sha256": "6b949d8318fd00088d0e33f6b024fe606092319bce6f7083f46e06ae5732ff5c"
+  },
+  {
+    "path": "日新笔记本-收藏预览.jpg",
+    "bytes": 124403,
+    "sha256": "a100dcb784939e81dc8043327e327392bb8cabf79b6f37c178f977a263c8e230"
+  },
+  {
+    "path": "渐变色生成器.html",
+    "bytes": 4794,
+    "sha256": "defd148e8504249ac2f2cb34ed61e7e513458a90eaaf4d18a2ef353ebd858b2e"
+  },
+  {
+    "path": "share card\\index.html",
+    "bytes": 2537,
+    "sha256": "7fad1cd3efde83e9b56c9e4b6b2cde005eb590a9d620c27d2b98cacd1aeee93d"
+  },
+  {
+    "path": "share card\\samples.js",
+    "bytes": 14045,
+    "sha256": "99bd1b2c5c1320ef335335f475d19717ee97cf3c010aa96e6a6db55aae1e9477"
+  },
+  {
+    "path": "share card\\share-card.css",
+    "bytes": 4359,
+    "sha256": "8a2b676f187093809edb721e01953198aee86accaf2bae6ec87758c17d00316a"
+  },
+  {
+    "path": "share card\\share-card.js",
+    "bytes": 12240,
+    "sha256": "53fb8e4ab530513b95c4fb6428d9e3136e6b78e40e2b91f16c7da758c02be4e9"
+  },
+  {
+    "path": "分享条目附件汇总\\AI赋能人文社会科学知识生产：可能与限度.docx",
+    "bytes": 15863,
+    "sha256": "12e83fbb0b354a907c5650e53976de188ee4dbd2958a4e53f5ce7773d80f0232"
+  },
+  {
+    "path": "分享条目附件汇总\\Epistemology of Cybernetics.docx",
+    "bytes": 45032,
+    "sha256": "1ac4a36e08ed3e3acc543450283a068ba448056cc44185250f05421d227a705d"
+  },
+  {
+    "path": "分享条目附件汇总\\关系量子力学.docx",
+    "bytes": 19233,
+    "sha256": "957c299b6d58b14d6d1320fe95c104e58910eeb5711e875c4c0b2d33df4bf013"
+  },
+  {
+    "path": "分享条目附件汇总\\日新.docx",
+    "bytes": 11852,
+    "sha256": "4ca109a636f225e0ddcb9953650e5960f0c2f21adb73ae4ed42288e27ae7a905"
+  },
+  {
+    "path": "分享条目附件汇总\\日新：王德威《华夷风起》.docx",
+    "bytes": 27863,
+    "sha256": "a5df16dab266303a229d3bf8dda95e6b068654e636696ec1466fd967450d1510"
+  },
+  {
+    "path": "分享条目附件汇总\\滕尼斯与涂尔干的论辩.docx",
+    "bytes": 34299,
+    "sha256": "d8787ecfabf1f66f66c040614d442b47ee9603e4cac22e894101851a57a038d7"
+  },
+  {
+    "path": "历届日新负责人导言\\严涵笑-2023.jpg",
+    "bytes": 992732,
+    "sha256": "5eb4e62107d9933b96b15b0853687033c7a19765cb4055a0b98ed9e0f4640fe3"
+  },
+  {
+    "path": "历届日新负责人导言\\严涵笑-2024.jpg",
+    "bytes": 893460,
+    "sha256": "fcdbf238b7f9a1cfe4dd3f4455063dc4582d88eed6edf6dcf7d05a374126f9b5"
+  },
+  {
+    "path": "历届日新负责人导言\\叶锦灏-2025.jpg",
+    "bytes": 992751,
+    "sha256": "aa00ffc2d091dc99592782dc8d9e79cffa5c82059080cae6aff503227d0c1363"
+  },
+  {
+    "path": "历届日新负责人导言\\周佳琦-2026.jpg",
+    "bytes": 1013595,
+    "sha256": "82a7e368c837f859580d0f6a1e68593ec3d9ed4de55b62c696fea17a3ebb8c4d"
+  },
+  {
+    "path": "日新库\\日新知识分享整理.csv",
+    "bytes": 418416,
+    "sha256": "584c49b3421857d46aecc875342dffecb68168d773e7039714d2f1527b5c6cf4"
+  },
+  {
+    "path": "日新库\\日新知识分享整理_扩展Tag.csv",
+    "bytes": 424417,
+    "sha256": "c845aa4d3a0aac3b3d51a1043f99a3b0fd3d4cc596c6c48411ac7c040b968de3"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\building-preview.html",
+    "bytes": 2744,
+    "sha256": "3d46f66efcca90bbe1e8c38bdabf4ecc9898d7630ef6642703335e0185f89e72"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\building-preview.js",
+    "bytes": 24589,
+    "sha256": "1c0279bc0df72281647eb2f71d9cd0932ad3d0eb9f54d5aa6eac8cf427c11755"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\icon-preview.html",
+    "bytes": 3940,
+    "sha256": "097e1a3bae5d1fbce2c06c945fd680e02670af322a5b2bb94fef714ed51b8be8"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\index.html",
+    "bytes": 734666,
+    "sha256": "ed9a8e56ab6d15c23865f12b05d12e115c15e483998a1f433f4d03ac33f4c28b"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\intro.html",
+    "bytes": 6857,
+    "sha256": "8d9ae73079d98c8b81854adcf6209e5326d6f2affc4edc63318dba45e4ba5cfe"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\notebook.css",
+    "bytes": 9536,
+    "sha256": "e2ca0af654e2b914bd00d1cfd45f3b67550a65b5dc3ba0bd1c40199d7f6a4276"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\notebook.js",
+    "bytes": 21717,
+    "sha256": "11242ded7b1fe78279505c58275939ad65e24be1e5104baf19ac928fbef2605d"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\share-card.css",
+    "bytes": 4358,
+    "sha256": "03c1dab4204ee4b1eb79b70c8a84fdb0db15b717f6635532c1425fefa6a94174"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\share-card.js",
+    "bytes": 12240,
+    "sha256": "53fb8e4ab530513b95c4fb6428d9e3136e6b78e40e2b91f16c7da758c02be4e9"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\topic-models.js",
+    "bytes": 6148,
+    "sha256": "35c6563ba7bbae114d15aa731959916d5e9bd5ac81501eeae21101ffb8138a44"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\twilight.css",
+    "bytes": 406,
+    "sha256": "e1601d439e8ad6163c2252b929c0ad8823ec9438f706061c54ea5237015232b6"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\vendor\\OrbitControls.js",
+    "bytes": 26375,
+    "sha256": "02bb4ade710f3e607329e37a21f098bc3ac70eb6e33daf8a65e79f4db785e7b2"
+  },
+  {
+    "path": "rixin-knowledge-starfield\\dist\\vendor\\three.min.js",
+    "bytes": 603445,
+    "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\building-preview.html",
+    "bytes": 2744,
+    "sha256": "3d46f66efcca90bbe1e8c38bdabf4ecc9898d7630ef6642703335e0185f89e72"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\building-preview.js",
+    "bytes": 24589,
+    "sha256": "1c0279bc0df72281647eb2f71d9cd0932ad3d0eb9f54d5aa6eac8cf427c11755"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\icon-preview.html",
+    "bytes": 3940,
+    "sha256": "097e1a3bae5d1fbce2c06c945fd680e02670af322a5b2bb94fef714ed51b8be8"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\index.html",
+    "bytes": 742315,
+    "sha256": "39b42bf7fe0842aea3ce163820b6110b23a6fd62c9a285693e2611671c622246"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\intro.html",
+    "bytes": 6857,
+    "sha256": "8d9ae73079d98c8b81854adcf6209e5326d6f2affc4edc63318dba45e4ba5cfe"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\notebook.css",
+    "bytes": 9617,
+    "sha256": "22e583b244bab972c80befcc7c7a1562296dc3ff02af89714339a1d95d516bf5"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\notebook.js",
+    "bytes": 21942,
+    "sha256": "79684b0dc78c4f196ab67d9a6dfb778f7625a76788a62e63d3b1f670c14668a1"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\share-card.css",
+    "bytes": 4500,
+    "sha256": "e6c1ef5c15b34d41524c72e1d11abce945bf17c69fc8d8eeddb28d5b28fc8faf"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\share-card.js",
+    "bytes": 5699,
+    "sha256": "e91a7932e900b646501c7785e86acf9068807d0af58ab406ae7865f016d36d16"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\topic-models.js",
+    "bytes": 6285,
+    "sha256": "2f0173318c8044996d9ebe837f95ac92184d36a1a6f3170ec7f460f88dae5815"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\twilight.css",
+    "bytes": 406,
+    "sha256": "e1601d439e8ad6163c2252b929c0ad8823ec9438f706061c54ea5237015232b6"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\vendor\\OrbitControls.js",
+    "bytes": 27420,
+    "sha256": "5742860df2533c1c5ed580f939228f2a0d88b14967bb167dc9954ceedb1616e8"
+  },
+  {
+    "path": "rixin-online-sync\\.sites-checkout\\dist\\vendor\\three.min.js",
+    "bytes": 603451,
+    "sha256": "7ae04663bb431808bc025280122162029ea3a354efc5fcca8bd8f95d1a1933e9"
+  },
+  {
+    "path": "日新库\\2025春\\日新收集-2025春.xlsx",
+    "bytes": 12897,
+    "sha256": "00cf1857b58d4a8da047efb6d80b3198fa348d4180771fe77451ea1794e32bd6"
+  },
+  {
+    "path": "日新库\\2025春\\日新组-工作手册.docx",
+    "bytes": 6974,
+    "sha256": "c98d6293dd8300034e2e849701f5d750b311ccfe8f36a35d6a403279faadf086"
+  },
+  {
+    "path": "日新库\\2025秋\\日新收集-2025秋.xlsx",
+    "bytes": 13007,
+    "sha256": "72f08ac88a2d688d4d664bb2ecafbb039cf3c987d25c69ebb8c337e5f55b437f"
+  },
+  {
+    "path": "日新库\\2025秋\\日新组-工作手册（2025秋）.docx",
+    "bytes": 135169,
+    "sha256": "a2517dca99ff4339714a16a0239d0ae8f464ed3d4c1c46e62bb0721e55e3bc15"
+  },
+  {
+    "path": "日新库\\2026春\\日新收集-2026春 .xlsx",
+    "bytes": 15995,
+    "sha256": "d415d1bec29e55e9e49916327bd48c3f3d57ae345d77bfb3fc7dc970f3f234f9"
+  },
+  {
+    "path": "日新库\\2026春\\日新组-工作手册（2026春） .docx",
+    "bytes": 1282559,
+    "sha256": "e0b8da594dc71ebef4d3f286fc8bbb1f3a35f8857ff70cf68d2389900a8c15cb"
+  },
+  {
+    "path": "日新库\\2026秋\\日新收集-2026秋.xlsx",
+    "bytes": 14965,
+    "sha256": "fdff26f5da1c585d8e488066164da78f25a38234fe7362bb85aea6dcc904bc9f"
+  },
+  {
+    "path": "日新库\\2026秋\\日新组-工作手册（2026秋）.docx",
+    "bytes": 1282963,
+    "sha256": "3b2a0959ee15754e141bb4270f2874ac601b2b4903214d8223e38ac118936652"
+  },
+  {
+    "path": "日新库\\知识库\\AI for Science下，表达能力与情感需求是否会随着使用而减退？  .docx",
+    "bytes": 120762,
+    "sha256": "9b4ded0b123c6c6229aa0372088bd48574e3aeced0ce9e389607fbcad70b225c"
+  },
+  {
+    "path": "日新库\\知识库\\AI在生活中的使用——针对AI导致人类能力弱化与丧失的担忧.docx",
+    "bytes": 5287,
+    "sha256": "014092a86abe886f81c33db27f0fec30ebaeb079f652373c0994fe7d2368d610"
+  },
+  {
+    "path": "日新库\\知识库\\flatform展看展指南：光影合奏与影画合璧.docx",
+    "bytes": 1331376,
+    "sha256": "d9379d834e3d3a820b1a61b43890c2166fdad3b2bcd755bf6f83a037f83c3654"
+  },
+  {
+    "path": "日新库\\知识库\\UP主推荐——H2元素实验室与拉挖稀.docx",
+    "bytes": 4159,
+    "sha256": "c795af4516db60e5e919c712e07b60356313e8d6e341367eb5bf217d4c459960"
+  },
+  {
+    "path": "日新库\\知识库\\Wojak神话大系：Windows画图与现代人的精神肖像.docx",
+    "bytes": 1480517,
+    "sha256": "2757111d34f295f9217119c91c532c4d966c8e28997a5f9a840c302de0afc6f9"
+  },
+  {
+    "path": "日新库\\知识库\\“持续不断记录，意义自然浮现”——Flomo，一款记录软件.docx",
+    "bytes": 5427148,
+    "sha256": "fa2934e870ca3dfc6d64b6a2312899a8e5b5932731099822093fa50608e8ac0a"
+  },
+  {
+    "path": "日新库\\知识库\\“美”可令人扫兴，而“我于无佛处称尊”.docx",
+    "bytes": 1213680,
+    "sha256": "7fce8114474fb0b05934e202bda3458ff0b4a2a7ae34ff1cc56ea945a08b2d5f"
+  },
+  {
+    "path": "日新库\\知识库\\《五号屠场》——以科幻视角回炉战争创伤.docx",
+    "bytes": 4438,
+    "sha256": "c3308494d1274f4f6b8119ddaeadb90953335b08bd43c6995fdba3d8439692c6"
+  },
+  {
+    "path": "日新库\\知识库\\《以日为鉴：衰退时代生存指南》读书分享.docx",
+    "bytes": 5094,
+    "sha256": "6c1c4f691e0216b8b71654c9ac6492df0cdebb6206bc962a8bf673061b624846"
+  },
+  {
+    "path": "日新库\\知识库\\《哲学·科学·常识》.docx",
+    "bytes": 4114,
+    "sha256": "63240fb029b04f26972bb4a0391cd6fb6ccc0208b92841cd529715606bc3a9af"
+  },
+  {
+    "path": "日新库\\知识库\\《失明漫游记》与《复明漫游记》：看得见是唯一的原罪.docx",
+    "bytes": 4262,
+    "sha256": "1b5a8a2b703c74003fc410ade68ba3b7967fcee07119ff3bcd5065b061a10524"
+  },
+  {
+    "path": "日新库\\知识库\\《彗星来的那一夜》——平行世界相交下的人性追逐.docx",
+    "bytes": 4550,
+    "sha256": "b8a45294a0d6576cd362b9dd8c1ea4f7d2c0d04482bc520d4633c3599baa4f4a"
+  },
+  {
+    "path": "日新库\\知识库\\《房债：为什么会引起大衰退》.docx",
+    "bytes": 560945,
+    "sha256": "bb810dd6376b4586fbd12fa2f3119098ee38b83dcbc69daf28dd911b9282ad78"
+  },
+  {
+    "path": "日新库\\知识库\\《挽救计划》：喜剧创作模板中的非英雄人物与成功.docx",
+    "bytes": 4215,
+    "sha256": "1d5dbc2b3dd2f8b20229820fa81c7cbcdc0bce23040e42beb6fa6cddf0d2aa90"
+  },
+  {
+    "path": "日新库\\知识库\\《翠乡梦》包含的内容——尝试“比较”和“分析”.docx",
+    "bytes": 3683,
+    "sha256": "ba2193f6e24ccdd5cfd298a4b48a0208ad9965f9b9b54fc763c88936dd1474b2"
+  },
+  {
+    "path": "日新库\\知识库\\一览无遗的你？——心理防御机制介绍.docx",
+    "bytes": 4883,
+    "sha256": "67495d35a1dd25abaab709e2432f832ccf336452a00658cad2a72646e8b42219"
+  },
+  {
+    "path": "日新库\\知识库\\与神同行：希腊史诗中杀人者被异邦接纳的背后.docx",
+    "bytes": 7352,
+    "sha256": "c3695fb527f7419e720f92f1843a4abd0b13f64aea97f4d1c63c01f33eb1faf9"
+  },
+  {
+    "path": "日新库\\知识库\\个人服用草酸艾司西酞普兰近5个月的体验.docx",
+    "bytes": 4061,
+    "sha256": "df636422252e56beefa947b4eb4957e097350025e3c610726d075f792a1c3d67"
+  },
+  {
+    "path": "日新库\\知识库\\中世纪手抄本风格游戏推荐——Pentiment.docx",
+    "bytes": 16023254,
+    "sha256": "b7d5f5a8f3a829d962e41fe5baed27359a51c51ea309a8186e769fc24755fc37"
+  },
+  {
+    "path": "日新库\\知识库\\中国基层社会田野调查作品推荐.docx",
+    "bytes": 4740,
+    "sha256": "1354ea50cb261ca423d902c61d0e0276b7a2133ed110d2be6c0e8b7589b2a24f"
+  },
+  {
+    "path": "日新库\\知识库\\书籍分享：《策略思维_商界、政界及日常生活中的策略竞争》.docx",
+    "bytes": 5039,
+    "sha256": "a1c7d1020a920231cf44391e56e2b1f8c7f28b3ea5ed188fe9713bfee5c516fb"
+  },
+  {
+    "path": "日新库\\知识库\\于模糊与渺远中，重新触摸生活的纹路——科塔萨尔《南方高速》.docx",
+    "bytes": 4299,
+    "sha256": "22f067a9284f047122aca2eb0b8ad26a6d9c1b8e072443783a6f0165c40625bb"
+  },
+  {
+    "path": "日新库\\知识库\\人偶服之下，童话守护者的职业现实.docx",
+    "bytes": 5974,
+    "sha256": "90ec5fd083eb00d1d2e892989859106319fe536f5f172aeeeb60248731022bbf"
+  },
+  {
+    "path": "日新库\\知识库\\什么是“喜欢”？——从意向性角度的思考.docx",
+    "bytes": 4509,
+    "sha256": "212644ed378c9b54717103c5c57b16ca880fa2f704b4e2ba20922ace38e66c46"
+  },
+  {
+    "path": "日新库\\知识库\\什么是跑团游戏？——对桌上角色扮演游的介绍.docx",
+    "bytes": 5363,
+    "sha256": "99b5c1738ae03cf80363782c8c5d8be4ed6f7cdb8d5a1c1a8cdc5d59b89919a7"
+  },
+  {
+    "path": "日新库\\知识库\\从《三体》思考人类文明之发展.docx",
+    "bytes": 4292,
+    "sha256": "6da9a54dce760228407839e8f93e46515f7306e09a0f0750d27df95e425b2d8c"
+  },
+  {
+    "path": "日新库\\知识库\\从万隆到当下：亚非团结运动的兴衰与精神重生之路.docx",
+    "bytes": 5002,
+    "sha256": "b08f24ae2e134f21ba420d08c66eeb56df7382e14109096b972153ed37e83e14"
+  },
+  {
+    "path": "日新库\\知识库\\从权力的代际交接看“35岁中年危机”.docx",
+    "bytes": 4614,
+    "sha256": "5b95addeeace87e57000c64c90f93798678b90b6b56ed50f410afe8b5e38f077"
+  },
+  {
+    "path": "日新库\\知识库\\从电池包弹射问题看个人安全与集体安全的边界.docx",
+    "bytes": 3830,
+    "sha256": "8b9f2a3c57643561eca9e74cfd9cb2505fc7b07d4133666dc54e32736a96a543"
+  },
+  {
+    "path": "日新库\\知识库\\从网络无政府主义看标签滥用现象.docx",
+    "bytes": 5481,
+    "sha256": "8ba114b915ab48f6b73fcd8a8ad337a8042e23ce43076f952c2bbfa1ab5b0091"
+  },
+  {
+    "path": "日新库\\知识库\\仪式成就节日——记忆的可感知、可参与与可传递.docx",
+    "bytes": 5320,
+    "sha256": "7662a17d57dfe965e6a5ef2144098fd7feb83e2447d3c549c32bc6d6caa32c05"
+  },
+  {
+    "path": "日新库\\知识库\\会话分析（conversational analysis，简称CA）中的轮次转换（turn taking）问题.docx",
+    "bytes": 579146,
+    "sha256": "da865e5b814ba231e05e7feea06085dfdc80dee71b0ee068fe4b581a5062a07b"
+  },
+  {
+    "path": "日新库\\知识库\\何种生活？谈有限的精神与克制的爱欲.docx",
+    "bytes": 5279,
+    "sha256": "02adb9603694ddb2727d925c626fbc486e0c96e6880fd66837d1f8b9c74fb208"
+  },
+  {
+    "path": "日新库\\知识库\\信息源推荐：中东网站与全球南方.docx",
+    "bytes": 4504,
+    "sha256": "b7e74272247a2fda998166b4cff76b260997a17e18dba9cda1e02c5aed6550c8"
+  },
+  {
+    "path": "日新库\\知识库\\关于亲密关系的看法：爱彼此与弃完美.docx",
+    "bytes": 5029,
+    "sha256": "88ec05c194bb3bd8be14263f940a2091d0a3306143337b788e1e5337942aa65f"
+  },
+  {
+    "path": "日新库\\知识库\\关于外语学习的思考.docx",
+    "bytes": 4354,
+    "sha256": "65307754979d6bbb63e6bad10e549a8dbf4f9347d9486050f402c6c2e8d87629"
+  },
+  {
+    "path": "日新库\\知识库\\关于实证主义的思考：恢复总体性的认识.docx",
+    "bytes": 6481,
+    "sha256": "95275b4d720d398cb637fb794aa9f7fbef2c98ab0b8ae1183d51a6c1efffc09f"
+  },
+  {
+    "path": "日新库\\知识库\\关于死亡.docx",
+    "bytes": 4288,
+    "sha256": "dd2029457a628b5e3be60e831f9f9535a60da13d36ef44a44ff078e939688498"
+  },
+  {
+    "path": "日新库\\知识库\\关于游戏参与者社交关系变化的思考.docx",
+    "bytes": 4475,
+    "sha256": "754f1ab30b5cffa7f179d13094515f364404f94d5cfee4035eceb0d72dd33a57"
+  },
+  {
+    "path": "日新库\\知识库\\关于道德的思考.docx",
+    "bytes": 4310,
+    "sha256": "76fc10a4a856a8437912025738126dba327beab4191c6e1d9ab9bbab1528e1b2"
+  },
+  {
+    "path": "日新库\\知识库\\医患僵局——消费主义与高压体系的冲突、信息不对称与天然不信任.docx",
+    "bytes": 4922,
+    "sha256": "88ee1bb877b1bc1221ccf06e2109144baf7fff8ced34dcc224f921db880576f9"
+  },
+  {
+    "path": "日新库\\知识库\\博弈论中的焦点在集体行动中的作用.docx",
+    "bytes": 5548,
+    "sha256": "595615122be497c099e9c23c61b1cf798ce49166ce4745963c83263a33cd83e1"
+  },
+  {
+    "path": "日新库\\知识库\\反思华工歧视：为何总是弱者挥刀向更弱者？.docx",
+    "bytes": 4573,
+    "sha256": "a2f6970d5d15566c687a35e9b4e9ae3436c6e04ae6621180165b54a75705579b"
+  },
+  {
+    "path": "日新库\\知识库\\史前平等主义——从人类学与生物学视角切入.docx",
+    "bytes": 8425,
+    "sha256": "a655e94da313729c902fe9dcd8f68f6d8aeb1c664cebb94d42c4ccfc05a346ee"
+  },
+  {
+    "path": "日新库\\知识库\\哲学概念：本质主义的分享.docx",
+    "bytes": 5725,
+    "sha256": "9e926262dc9d552a34efe905b84bbe08535c620008bc7c47cb55d661f3cd061e"
+  },
+  {
+    "path": "日新库\\知识库\\基于身份：为何追求平等，不平等仍处处存在？.docx",
+    "bytes": 4325,
+    "sha256": "39818b28b009cbcbfe65f53866ee4663437633d05c9183babd663c398077b0b8"
+  },
+  {
+    "path": "日新库\\知识库\\天气-气候可预报性.docx",
+    "bytes": 4457,
+    "sha256": "41a5dd588069aeb03c8beb07978f8de0f403f7a58175c4088487dc7219a01cf1"
+  },
+  {
+    "path": "日新库\\知识库\\契诃夫《第六病室》：以精神自由为名的冷漠与自洽.docx",
+    "bytes": 4435,
+    "sha256": "c391b2eec761cd2e85975fd0a1596c7c2361fcdab9e112093e3171c4fb2487cd"
+  },
+  {
+    "path": "日新库\\知识库\\如何自学大学知识.docx",
+    "bytes": 6547,
+    "sha256": "d62d6362eb8acea210bdddc34a6298dac0e4594c47e1f3086fcd7ac7b5f62612"
+  },
+  {
+    "path": "日新库\\知识库\\对音乐去人类中心的思考：Cicada的万树蝉鸣与纷融音景.docx",
+    "bytes": 4755,
+    "sha256": "01891bfe4564e1c8fbd3cd414fb87965e868508028d01b40f665f370df971bd3"
+  },
+  {
+    "path": "日新库\\知识库\\就日本恐怖片的复仇方式谈法律在弱势群体诉求中的缺位.docx",
+    "bytes": 5511,
+    "sha256": "a95868e58148f1994c4e7a261d23dfd6d2c2b361a87494ce3398f2bc6b91a174"
+  },
+  {
+    "path": "日新库\\知识库\\当代前沿民主理论的动态.docx",
+    "bytes": 4620,
+    "sha256": "6c98c508466b7b430fbbb79387bf583f9c8107e6c4cc883680c0c90d212bc8b8"
+  },
+  {
+    "path": "日新库\\知识库\\当代艺术创作的三个构想.docx",
+    "bytes": 5974,
+    "sha256": "f1917d08549611acdbead825b445950b2864da5d352117566888ab27f946bd88"
+  },
+  {
+    "path": "日新库\\知识库\\怀旧文化——从对未来的想象、逆托邦到个性.docx",
+    "bytes": 685346,
+    "sha256": "034b6e9d8780e6bf5b3500e235689ef064fc753aec6d45630d853ab0c794dcac"
+  },
+  {
+    "path": "日新库\\知识库\\拍卖的四种常见形式和出价逻辑.docx",
+    "bytes": 359877,
+    "sha256": "2ae6a18afb411502d71300b045cbc400497e4d752eb58a03daf0943a968f3275"
+  },
+  {
+    "path": "日新库\\知识库\\拖延的解决之法——承认自我的权威性.docx",
+    "bytes": 5247,
+    "sha256": "54245c6633429c5a1fa2673110fb25e750a924d97fb9bb2a710b0c1cb0ec8c1a"
+  },
+  {
+    "path": "日新库\\知识库\\拼团人生：家庭究竟由什么构成？.docx",
+    "bytes": 4266,
+    "sha256": "fd07580894629a31047b583e739874038b1f571701d1e22f2caf47c835d38c29"
+  },
+  {
+    "path": "日新库\\知识库\\摄影的艺术性界定：实体过于精细化加工会否削弱拍摄的意义？.docx",
+    "bytes": 4169,
+    "sha256": "96fa409a24e135df0c7c0f484496b36ad47632e71a8c093f5598365702e7111f"
+  },
+  {
+    "path": "日新库\\知识库\\播客推荐：the psychology of your 20s.docx",
+    "bytes": 4398,
+    "sha256": "bb64cf08bc054dca290af7fed5f0e367d79cfb90c9402a422e662916771a2aad"
+  },
+  {
+    "path": "日新库\\知识库\\时装周历险记.docx",
+    "bytes": 931774,
+    "sha256": "f74caffe72a5ae77152fa57b36590d1d2148ef228c67596274773df7359c09e9"
+  },
+  {
+    "path": "日新库\\知识库\\智能媒介的变革：颠覆新闻的生产方式.docx",
+    "bytes": 4232,
+    "sha256": "26272473f5b17c8fbb52db1dd732a4bf979b1a1ccf1950d0bf0eee0e740a5386"
+  },
+  {
+    "path": "日新库\\知识库\\最小阻力路径.docx",
+    "bytes": 1149733,
+    "sha256": "422b53edbb15efd58f28ec9e4542aefdbfeabca49ed5c657f57b4c2a6fa1fbd9"
+  },
+  {
+    "path": "日新库\\知识库\\有关拖延心理的视频.docx",
+    "bytes": 3713,
+    "sha256": "40b807b9d172a13baac2f5f8c383cd49a80de0e6e7a13c1d3b02295968af2bc5"
+  },
+  {
+    "path": "日新库\\知识库\\未命名文件.docx",
+    "bytes": 4685,
+    "sha256": "7106ba14cf5599cbadd8b967b3e31a83eb13fd53b3eefb43af5a8e92cdfbb0e2"
+  },
+  {
+    "path": "日新库\\知识库\\浅谈反出生主义及背后社会心理.docx",
+    "bytes": 4885,
+    "sha256": "35b849e5a941d6b915e338c0e3573d324cb0f3444aee36aa4abed2fd6027d84d"
+  },
+  {
+    "path": "日新库\\知识库\\浅谈构成主义：与至上主义和艺术政治化.docx",
+    "bytes": 1973439,
+    "sha256": "5e9de56ceea2c7b859d08d321f5fcef73872b35d3519ef712811b1234777d4a2"
+  },
+  {
+    "path": "日新库\\知识库\\浅谈语言与文学写作的关系.docx",
+    "bytes": 4727,
+    "sha256": "d6b5d6c6210b8b73149c98e7cb17dbcc1a87a114714538231515cfa9fe4e4b3d"
+  },
+  {
+    "path": "日新库\\知识库\\浏览器扩展推荐.docx",
+    "bytes": 936599,
+    "sha256": "602df330d57f9d1a931a24261663a607b8acea40f5ea5d3daf6ed44499ac578c"
+  },
+  {
+    "path": "日新库\\知识库\\消费者维权边界：骑手超时投诉问题.docx",
+    "bytes": 4169,
+    "sha256": "e4f66ce171e603fbf1d8beca0a5d2f476a29465b0e957b88da47d64f6b68fd37"
+  },
+  {
+    "path": "日新库\\知识库\\爱尔兰随笔.docx",
+    "bytes": 4431,
+    "sha256": "fb3097d0f3674a03259a75b826bb5efba1293134d1b5d916673941c5a40c6be1"
+  },
+  {
+    "path": "日新库\\知识库\\物理学与其他学科的交融：方法论和理论架构.docx",
+    "bytes": 4324,
+    "sha256": "e08614849cc0e50305172eaeac4c100134b89526d332873973125f5b19678841"
+  },
+  {
+    "path": "日新库\\知识库\\王德威《华夷风起：华语语系文学三论》.docx",
+    "bytes": 3960,
+    "sha256": "6b8cc260a3b9f3ee5f0d7fb9abeca0ac31e931ff97ff535ad28d61a56dda60e4"
+  },
+  {
+    "path": "日新库\\知识库\\玛丽·哈灵顿：反动女权主义的思考.docx",
+    "bytes": 4993,
+    "sha256": "4e6408fa895c8fc960fe40d5aa1a888454b3f0ba780aec3d4a9b27e50b296339"
+  },
+  {
+    "path": "日新库\\知识库\\现实的隐喻？跑团克鲁苏元素作品推荐：路易斯安那系列三部曲之一“低电”.docx",
+    "bytes": 5503,
+    "sha256": "51b2cad8f11101e05460b119df93c2e271a62c7be520dde3ffc6d19ea8928d71"
+  },
+  {
+    "path": "日新库\\知识库\\理想之下的自我突围：我与我周旋久，宁作我.docx",
+    "bytes": 6856,
+    "sha256": "364f59a021bea51e7b3eeac19073ca78598f79d21f0c374397263889464ef877"
+  },
+  {
+    "path": "日新库\\知识库\\生死与历史的交汇——观敦煌佛爷庙湾画像砖墓有感.docx",
+    "bytes": 14666137,
+    "sha256": "9a072e22af009bcb26f32a986dfde3cf947fe76c0287afcde3f728d1a49438b5"
+  },
+  {
+    "path": "日新库\\知识库\\生活方式：从人物中获得生命体验与力量.docx",
+    "bytes": 5696,
+    "sha256": "b135c71c53bac8e251bdacb90fd223985830dc3a1248296a5d537f6f3e49b763"
+  },
+  {
+    "path": "日新库\\知识库\\疾病复现的平行窗口：ASD和ADHD小鼠模型的行为检测.docx",
+    "bytes": 6784,
+    "sha256": "0b55c6c6520cca41efd306db3740e9a21b9792001d60a22ab28d7c4f1d19c5fd"
+  },
+  {
+    "path": "日新库\\知识库\\纪录片《在世界尽头相遇》推介——窥见人文之思.docx",
+    "bytes": 4847,
+    "sha256": "4d04483eee438bad6869e3b8c0f2184d9ee14a293dbab8f222156ded956dc6cc"
+  },
+  {
+    "path": "日新库\\知识库\\纪念碑谷游戏分享：沉浸式放空.docx",
+    "bytes": 2464264,
+    "sha256": "03c9528f36a3262e9af5ecebc4912f38223650edb75e5bcf2f2277a028ea9764"
+  },
+  {
+    "path": "日新库\\知识库\\美德伦理学中的行为和行为者.docx",
+    "bytes": 5465,
+    "sha256": "0337402b2b593259b287b72ac9f493f4cc17062b111fb8f760a46244a20f4cca"
+  },
+  {
+    "path": "日新库\\知识库\\自由派与保守派：不止政治立场，亦在人格特质.docx",
+    "bytes": 4623,
+    "sha256": "c02d5510174dff1904e2c75d34300f68f080ac0dcfbabbd432557d736b89fbe4"
+  },
+  {
+    "path": "日新库\\知识库\\虚拟细胞快速兴起——生命系统的复杂超越测量与建模.docx",
+    "bytes": 6159,
+    "sha256": "704cf07f272348d08145c11e65c9cba3d1da66f8ab39df11a9355c5a0aa1d53b"
+  },
+  {
+    "path": "日新库\\知识库\\蜻蜓行为现象：大蜓风扇实验.docx",
+    "bytes": 4691,
+    "sha256": "ee89db6ad74325753c4d57051d684c6b29b6a85fcd26863cf9269e4881f241bb"
+  },
+  {
+    "path": "日新库\\知识库\\观李昌珏刑侦科学博物馆有感：掀开血案的一角.docx",
+    "bytes": 5230,
+    "sha256": "e45d2108041a96e5016a5b231b9d3abb35ca2d4545ebc67250f4299df64774b9"
+  },
+  {
+    "path": "日新库\\知识库\\解锁 “输出型快乐”：钩织如何编织生活成就感.docx",
+    "bytes": 1740085,
+    "sha256": "637b1a4e5820d3807f1d8725f21172698c7a7443e10d5f1c9253449e3237e782"
+  },
+  {
+    "path": "日新库\\知识库\\讲座笔记：非洲城市中的左翼青年政治与全球六十年代的再书写.docx",
+    "bytes": 4032,
+    "sha256": "1462fc40b18defea7ed1f0359bf536fa48a939dd6a8247c18bbcf670d7f4cf2c"
+  },
+  {
+    "path": "日新库\\知识库\\讲座转述：“艺术馆的内与外”.docx",
+    "bytes": 213101,
+    "sha256": "ad9da6e948e4cf312492942ddb0f85ffaf9b341c9dbe2b3a485a3ca1922448f5"
+  },
+  {
+    "path": "日新库\\知识库\\许倬云给年轻人的寄语——于当下建立互相依赖的友谊，追求纯粹的友情.docx",
+    "bytes": 5089,
+    "sha256": "42d1e8fd607b663c14bdaa68cbee583776594a13e7efc9e3654024edb1437957"
+  },
+  {
+    "path": "日新库\\知识库\\读《东方之旅》有感：关于幻想世界中的爱与和谐.docx",
+    "bytes": 5568,
+    "sha256": "a4f3c0d4d3687e05ee50a8924cbf038e744f702f1e4266127c6d2a1f904cc020"
+  },
+  {
+    "path": "日新库\\知识库\\读裘锡圭《谈谈学习古文字的方法》有感.docx",
+    "bytes": 4456,
+    "sha256": "455d1ee6e39d35f233ad9decaa4f9c235dd427ef579b4317399d2b272a644b65"
+  },
+  {
+    "path": "日新库\\知识库\\谈_ti_系列人格测试爆火的原因.docx",
+    "bytes": 5437,
+    "sha256": "5b5a94935fd789c5e83df4e9398925c52255d40705a6637e56bc0c98f5b847a6"
+  },
+  {
+    "path": "日新库\\知识库\\谈「三和大神」和「挂逼」文化：无奈与挣扎下的极简乐观.docx",
+    "bytes": 5344,
+    "sha256": "79ead75e02e0da7ff9d0704a0991300211ddbe94cb3a648f060230e5b25a9708"
+  },
+  {
+    "path": "日新库\\知识库\\谈对来沪随迁子女与随迁家庭的观察感想.docx",
+    "bytes": 5514,
+    "sha256": "ce8ce921d1f44af3a8f8d953b158cdd40c94226fa7c1744eb688a648e9869abb"
+  },
+  {
+    "path": "日新库\\知识库\\费奥多尔·陀思妥耶夫斯基-卡拉马佐夫兄弟.docx",
+    "bytes": 7230,
+    "sha256": "8e8bf36f5adad361a1d8ba5fcb9566b58306bd1431d7f1db89277cb12dce5470"
+  },
+  {
+    "path": "日新库\\知识库\\跨性别认知是如何形成的？.docx",
+    "bytes": 6071850,
+    "sha256": "7189747e8948a8d65b6177710dfa9350534056de86786fd6271ec0d4378c621c"
+  },
+  {
+    "path": "日新库\\知识库\\通往多样性与个性化之路——对健全中心主义视角下医疗模式的无障碍建设反思.docx",
+    "bytes": 7229,
+    "sha256": "fcf753baf9576e38d413bcb5c304fd6e75d215eb1750618c9d7ce1f04be00cb1"
+  },
+  {
+    "path": "日新库\\知识库\\重新解释知识——葛梯尔问题对现代知识论的影响.docx",
+    "bytes": 5421,
+    "sha256": "91dfbcd98f88ef2755630636144575a0d6210d74218080abf70cf765ad14071c"
+  },
+  {
+    "path": "日新库\\知识库\\陈纪全：“网左”的身份与困境：当下中文互联网左翼意识形态浅析.docx",
+    "bytes": 4132,
+    "sha256": "68e8d0f630ccfa7cad11583263947b475af67ac4ff6da604e0550a9a61969a21"
+  },
+  {
+    "path": "日新库\\知识库\\韩国女性劳动者会-《大众文化的女性主义指南》.docx",
+    "bytes": 4855,
+    "sha256": "e46f01bfdd0a568bfd31cb352d88270c00a5dc376314e1264cc3b15b61cd3fbf"
+  },
+  {
+    "path": "日新库\\知识库\\音乐剧《伊丽莎白》的分享与理解.docx",
+    "bytes": 6039,
+    "sha256": "75599b011b74fa577cd27403ffbc3226091308d4852f5c200d1fb9e947d991f4"
+  },
+  {
+    "path": "日新库\\知识库\\马小淘《毛坯夫妻》.docx",
+    "bytes": 4440,
+    "sha256": "4df05f5e60a1e0c6a201efe5ecab0313d34b551101ff4c367068c1bd6fec6f50"
+  },
+  {
+    "path": "日新库\\知识库\\马斯克传记.docx",
+    "bytes": 4542,
+    "sha256": "1bab81150a1d42b507e23bb3c768ec5f2193abf3717a9c47a9b8f3db31d9270f"
+  },
+  {
+    "path": "日新库\\知识库\\黄德智《青年学者如何阅读学术著作和做读书笔记》.docx",
+    "bytes": 5113,
+    "sha256": "e9a59e33eff9e12bbde007d4ee38d55be274d8f412555a465cd51411069c85b7"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\AI冲击下，人们的出路在哪里？.docx",
+    "bytes": 5092,
+    "sha256": "4e58e9717d650e088e7b48484fc1d1170075a5dbb4683670353f545a140d3996"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\AI时代，如何做真正有价值的研究？.docx",
+    "bytes": 7878,
+    "sha256": "6e22014179847bf1a571e4b817a7bb4cbb7005d7147be055d7032c5a98dedd29"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\AI赋能人文社会科学知识生产：可能与限度.docx",
+    "bytes": 5341,
+    "sha256": "dbc5e27348da5c9e49f1b4166507a393f6d7e17376c21d0569a3969aa50f3340"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\BDSM学绳：作为缚手，带去与得到了什么？.docx",
+    "bytes": 1068829,
+    "sha256": "493d4454eed9471cb8ac539fde1139b848db304a3b1e514b205a80fa003fb98c"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\CFPS访员经历——选择的条件与局限.docx",
+    "bytes": 5611,
+    "sha256": "5c7b6ef84982e9763228a1cb8c2a7afbed1368a04a8ed35126a26b3565252ae4"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\Vtuber哲学简述.docx",
+    "bytes": 5267,
+    "sha256": "d4c9884973bc6bf0fcc79fdf05d7397bc49ff8ffc28b2d5a8dee9b2c2e362016"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\“述愿语”与“述行语”：从语言哲学到文学理论.docx",
+    "bytes": 5481,
+    "sha256": "1a9938791eddaabd5a55aec7a43b921b3b5627833e5f4e1a0092cec977fd3e61"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\乐队分享：Sigur Ros.docx",
+    "bytes": 3873,
+    "sha256": "d129761ce308b0c6c053984211a46c4ac4074a27c1f1f7eec4dd93730d96c57b"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\二阶控制论批判：实在与后客观性.docx",
+    "bytes": 4957,
+    "sha256": "04273fb2fe6855f34ad649302af838d94d738083a559ea94acd42e54e83efd09"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\人工智能的垃圾时间.docx",
+    "bytes": 4550,
+    "sha256": "4b3a2bb4b358f72b831d4dbed67c5cce8323d89cbcc5f34eab4ee329b4017a45"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\什么是主体性？——互联网热度之下的重新思考.docx",
+    "bytes": 5750,
+    "sha256": "fe01e57e0a19be8ab4f0d07c75b65476ff1463a611f5ef2f4648616e20cb3cf8"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\从“心灵延展”到大模型使用的认知责任.docx",
+    "bytes": 6175,
+    "sha256": "265a6c443ba0e02d9617ac48a2570b68f959b38c1f026186deb810e358edd370"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\从专能AI到通用AI：认知下放与信仰冲击.docx",
+    "bytes": 6322,
+    "sha256": "ae15bce748f74c3d35724a1061dfb8da6cfd25b7acc636f87e206e6168153d75"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\伦理学数学模型——初步想法.docx",
+    "bytes": 3509,
+    "sha256": "b07e657d6ffc59795c7f13908188d589a1bdb3322f93d9cec57bd643ac535ad1"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\关系量子力学：时时刻刻在发生的关系网络.docx",
+    "bytes": 4352,
+    "sha256": "d5221c5c63bb8142839d754583125ee0bd2c9eab7869042e2933ce5f7e9232f8"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\劳动法小贴士.docx",
+    "bytes": 7077,
+    "sha256": "0a238ad8a3eeabcad2edcaffc097054e3b1ca7456763fa0a68f8f0aa04bb5dee"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\卵子与精子：科学叙事中的性别想象.docx",
+    "bytes": 3582,
+    "sha256": "c8d5fd1a9a9f5973e0ff69e061fcffb3f124140cd93db7c0bb539a2e7aaba455"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\域外文化研究反思：从一篇书序说起.docx",
+    "bytes": 5030,
+    "sha256": "82f60f8b45928648074d069286f47197a9022b1e8f2e3e55aaf48da3c17d320d"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\大富翁游戏历史与资本困境突破.docx",
+    "bytes": 5498,
+    "sha256": "628894c11a4570ee4a54e8cc74beccd3df34bfe6aa93ece4636dbb3797d8ae5d"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\太一、北天极与北极星.docx",
+    "bytes": 6898,
+    "sha256": "24145e61c3566735c50658144d6a70917e950ce49b04f6211f764798a9e286fa"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\好书推荐：《变化社会中的政治秩序》.docx",
+    "bytes": 4410,
+    "sha256": "29f4998297f407eef4ea302a6322d6feff692de7cae12838d67a3811dde9b7b4"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\尼采《历史学对于人生的利弊》.docx",
+    "bytes": 4656,
+    "sha256": "8b998a3fda093764aed0d9275f38cbbed4419ddcdae6df1b1c872c836ae18466"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\巫毒教历史与内容简介.docx",
+    "bytes": 4891,
+    "sha256": "1b67f60e06ca4fbbd2422ee99b6d6b1ba1880d54509b2b01f38d8e9adcfbdfa4"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\建筑学博客《日常奇观》.docx",
+    "bytes": 2812665,
+    "sha256": "45e302e6f5ed932f0f45031d9a522ec1abc80a5f38c4e7f580968f4c472b8757"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\心理咨询的入门知识.docx",
+    "bytes": 5143,
+    "sha256": "126023fcad61fe34e59aa13730cc6df49905137c9a0badc5a393215ddede4352"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\恐怖叙事中的恐惧、秩序与道德.docx",
+    "bytes": 5303,
+    "sha256": "df39572b8f69a9cb29c049971e4e939c5ed5c360b18c08e79a3d890ad1c23965"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\恐惧景观——情感与环境的相互作用.docx",
+    "bytes": 4755,
+    "sha256": "396a55f1406972c72164bb28a5745f8512eda5a52102d0ef24372eb3b9a9232d"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\摄影史：彩色的出现.docx",
+    "bytes": 5135,
+    "sha256": "4327f629b97bcbc13689dc4edf2788a894553f651e707e29985991151009715d"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\政治需要法治与人治的结合.docx",
+    "bytes": 3484,
+    "sha256": "79ac7c20ac2bf2b30498356a0eba84d96220f15f4e2263f4be5c045e6bac04d3"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\教育与社会不平等：社群断裂下的伦理困境.docx",
+    "bytes": 3941,
+    "sha256": "22009f0cc8e41ad6a380c9ab05f1172db5e42ed72be5b1443351cd7e71c8eec2"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\数据发现足球：“高效球员”的另一面是个性的淹没.docx",
+    "bytes": 5765,
+    "sha256": "555eeca16474402348d33a6f53b59dcc3451f3c265322733272ecfcfd30f79aa"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\文明的异域想象与重构.docx",
+    "bytes": 5719514,
+    "sha256": "484f1dde9c04ca361d1b139ad797f5cd5d3aaa4e11fcaf048bd8e846797d5ecd"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\有用的小技巧-skill-可薅羊毛分享.docx",
+    "bytes": 4976,
+    "sha256": "4d6faebac63fa462e997c82ff4fc9728e7715ef44dad9a2a60c53f83ccd346c5"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\村上龙：快乐地生活需要能量，那就是斗争.docx",
+    "bytes": 4927,
+    "sha256": "3c3b578f15f0a4d2fb423b594b856a50ade8c041ba5a287f43cb01f3a68e72bd"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\沙丘词典：新词的汇编与分析.docx",
+    "bytes": 10734888,
+    "sha256": "9ba26de120c20ccb783702798e8e4e14dd9ceb34d58ae46b09aaf9299adb02ad"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\涂尔干与滕尼斯的论辩：有机性、共同体与现代社会会的性质.docx",
+    "bytes": 4414,
+    "sha256": "8b86f17bb1b8d55f6f825ea0c95224e1aff146fe761e0c62f8cc1b095de26d7e"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\留学英国期间的“中国存在感”.docx",
+    "bytes": 5514,
+    "sha256": "1b19d28c95ee61d713e7946acc37ea3f3626c6edfccfdac018df28cda691081d"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\研究当代中国问题，需从中国视角出发.docx",
+    "bytes": 4870,
+    "sha256": "47fc60983e8c4ed969075e3c15b35305395eb1287a2492e17937f7b6da7f8764"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\科学事实的合法性来源的另类解释.docx",
+    "bytes": 6025,
+    "sha256": "553acbcd64934f8e69da5b700b8c4830988c427d21563dcdd25ff422b51b0aaf"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\经济学视角下AI对传统投入-产出结构的影响：当注意力与认知成为瓶颈.docx",
+    "bytes": 5553,
+    "sha256": "85d599d0a4a2ef14327bc818f239c552a3b8f472cf643e6065cad3a4b520cc49"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\自然写作与新自然写作：文学、人与自然.docx",
+    "bytes": 1210505,
+    "sha256": "d8f030b90f4f3058b8fc23855daca589b9cf4746a7f54f977b2bf353cc8d1bfc"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\蓝光LED灯的简短历史.docx",
+    "bytes": 692572,
+    "sha256": "51e5c6c4fe9887eb3794c81bef0dcf1ff23ea8b0a877e83be09e94cf0d7f7af1"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\讲座转述：“艺术馆的内与外” .docx",
+    "bytes": 213114,
+    "sha256": "eb232f95b73970895646cd23e7e2bdc01b0ab20edc3790889f2666ebc35d8568"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\读不懂阴阳怪气的AI，写不出幽默的段子.docx",
+    "bytes": 5204,
+    "sha256": "1b67af0f86209a397a076b7fcf21d5a91a871c6fecab840ec0130bb8da63bd41"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\重思日常词——以“宗族”为例.docx",
+    "bytes": 4458,
+    "sha256": "b4e913a8294be57ce2663c667ae0056f6808a009bcc9acdaf4b2486d2d9400e3"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\金融制度极简简介.docx",
+    "bytes": 5417,
+    "sha256": "a1e4e8f47dcd3400915d5bbbcd0718fb1ed3241636018f2c937e1527f0501f7a"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\阿甘本的生命政治理论谱系.docx",
+    "bytes": 4222,
+    "sha256": "fa3b0b345e8f31d937312e775e31f45e1abc27f74a9119210b4767f838b4673f"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\麦克亚当斯：叙事认同.docx",
+    "bytes": 4701,
+    "sha256": "6cb7483381ce67bb1c9490b1bb0d828ca95acb85297fd5193b117eb94ecc6fda"
+  },
+  {
+    "path": "日新库\\2026秋\\知识库\\鼓掌理论：做打破门槛的鼓掌人.docx",
+    "bytes": 1490785,
+    "sha256": "807834b9a68590ebe238419e593a1fedef8899c9e709b85338f1ec1c8a544200"
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "source": "课程与讲座",
+    "behavior": "想起了自己的一段经历",
+    "fractional_weight": 0.6330555555555556
+  },
+  {
+    "source": "课程与讲座",
+    "behavior": "看见了世界的某个角落",
+    "fractional_weight": 1.0
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "想起了自己的一段经历",
+    "fractional_weight": 1.8263888888888888
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "看见了世界的某个角落",
+    "fractional_weight": 1.0277777777777777
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 8.308055555555555
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "试着把一件事想明白",
+    "fractional_weight": 12.3525
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 8.873333333333333
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 6.921944444444444
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 7.210833333333333
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "试着把一件事想明白",
+    "fractional_weight": 4.426111111111111
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 3.710833333333333
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 2.2524999999999995
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 3.358333333333333
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "试着把一件事想明白",
+    "fractional_weight": 3.295833333333334
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 3.4069444444444446
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 2.3027777777777776
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "看见了世界的某个角落",
+    "fractional_weight": 1.1944444444444444
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "看见了世界的某个角落",
+    "fractional_weight": 1.7361111111111112
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 1.4705555555555556
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "试着把一件事想明白",
+    "fractional_weight": 3.7205555555555554
+  },
+  {
+    "source": "他人的谈话与分享",
+    "behavior": "试着把一件事想明白",
+    "fractional_weight": 1.1666666666666665
+  },
+  {
+    "source": "他人的谈话与分享",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 1.1249999999999998
+  },
+  {
+    "source": "课程与讲座",
+    "behavior": "试着把一件事想明白",
+    "fractional_weight": 2.4524999999999997
+  },
+  {
+    "source": "课程与讲座",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 1.6538888888888887
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 2.333333333333333
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 1.6511111111111112
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 0.875
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 0.5902777777777777
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "分享一个可用的方法",
+    "fractional_weight": 0.638888888888889
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "分享一个可用的方法",
+    "fractional_weight": 1.6666666666666667
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "无法判断",
+    "fractional_weight": 1.25
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "无法判断",
+    "fractional_weight": 0.75
+  },
+  {
+    "source": "新闻与社会事件",
+    "behavior": "无法判断",
+    "fractional_weight": 0.25
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "无法判断",
+    "fractional_weight": 1.75
+  },
+  {
+    "source": "新闻与社会事件",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 0.22916666666666666
+  },
+  {
+    "source": "新闻与社会事件",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 0.1875
+  },
+  {
+    "source": "新闻与社会事件",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 0.1875
+  },
+  {
+    "source": "新闻与社会事件",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 0.0625
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 0.8958333333333333
+  },
+  {
+    "source": "课程与讲座",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 1.9913888888888889
+  },
+  {
+    "source": "课程与讲座",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 0.9525
+  },
+  {
+    "source": "课程与讲座",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 0.18055555555555555
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "把两件事联系起来",
+    "fractional_weight": 1.4722222222222223
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "把两件事联系起来",
+    "fractional_weight": 1.65
+  },
+  {
+    "source": "无法判断",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 1.5833333333333333
+  },
+  {
+    "source": "无法判断",
+    "behavior": "试着把一件事想明白",
+    "fractional_weight": 8.666666666666668
+  },
+  {
+    "source": "无法判断",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 6.166666666666667
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "无法判断",
+    "fractional_weight": 0.5
+  },
+  {
+    "source": "数字工具与AI对话",
+    "behavior": "试着把一件事想明白",
+    "fractional_weight": 0.4358333333333333
+  },
+  {
+    "source": "数字工具与AI对话",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 1.5608333333333333
+  },
+  {
+    "source": "数字工具与AI对话",
+    "behavior": "把两件事联系起来",
+    "fractional_weight": 0.3333333333333333
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "想起了自己的一段经历",
+    "fractional_weight": 1.8552777777777778
+  },
+  {
+    "source": "课程与讲座",
+    "behavior": "把两件事联系起来",
+    "fractional_weight": 0.28055555555555556
+  },
+  {
+    "source": "书籍与文学作品",
+    "behavior": "读到了一段好文字",
+    "fractional_weight": 0.5833333333333333
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "对某件事产生了疑问",
+    "fractional_weight": 3.165
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "想起了自己的一段经历",
+    "fractional_weight": 0.24833333333333332
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "把两件事联系起来",
+    "fractional_weight": 0.2222222222222222
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "分享一个可用的方法",
+    "fractional_weight": 0.1388888888888889
+  },
+  {
+    "source": "课程与讲座",
+    "behavior": "分享一个可用的方法",
+    "fractional_weight": 0.05555555555555555
+  },
+  {
+    "source": "无法判断",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 3.1666666666666665
+  },
+  {
+    "source": "无法判断",
+    "behavior": "无法判断",
+    "fractional_weight": 6.0
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "读到了一段好文字",
+    "fractional_weight": 0.25
+  },
+  {
+    "source": "无法判断",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 0.3333333333333333
+  },
+  {
+    "source": "无法判断",
+    "behavior": "想起了自己的一段经历",
+    "fractional_weight": 1.0
+  },
+  {
+    "source": "亲身经历与观察",
+    "behavior": "把两件事联系起来",
+    "fractional_weight": 1.025
+  },
+  {
+    "source": "数字工具与AI对话",
+    "behavior": "想起了自己的一段经历",
+    "fractional_weight": 0.10250000000000001
+  },
+  {
+    "source": "数字工具与AI对话",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 0.5625
+  },
+  {
+    "source": "无法判断",
+    "behavior": "读到了一段好文字",
+    "fractional_weight": 0.8333333333333333
+  },
+  {
+    "source": "影视、音乐与艺术",
+    "behavior": "想起了自己的一段经历",
+    "fractional_weight": 0.8177777777777777
+  },
+  {
+    "source": "数字工具与AI对话",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 1.165
+  },
+  {
+    "source": "数字工具与AI对话",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 0.04
+  },
+  {
+    "source": "新闻与社会事件",
+    "behavior": "看见了世界的某个角落",
+    "fractional_weight": 0.16666666666666666
+  },
+  {
+    "source": "数字工具与AI对话",
+    "behavior": "分享一个可用的方法",
+    "fractional_weight": 1.0
+  },
+  {
+    "source": "他人的谈话与分享",
+    "behavior": "发现了一个新东西",
+    "fractional_weight": 0.16666666666666666
+  },
+  {
+    "source": "他人的谈话与分享",
+    "behavior": "把两件事联系起来",
+    "fractional_weight": 0.08333333333333333
+  },
+  {
+    "source": "他人的谈话与分享",
+    "behavior": "对习以为常的事情提出异议",
+    "fractional_weight": 0.375
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "看见了世界的某个角落",
+    "fractional_weight": 0.375
+  },
+  {
+    "source": "他人的谈话与分享",
+    "behavior": "无法判断",
+    "fractional_weight": 0.5
+  },
+  {
+    "source": "无法判断",
+    "behavior": "看见了世界的某个角落",
+    "fractional_weight": 0.5
+  },
+  {
+    "source": "无法判断",
+    "behavior": "分享一个可用的方法",
+    "fractional_weight": 0.25
+  },
+  {
+    "source": "他人的谈话与分享",
+    "behavior": "想象事情还可以怎样",
+    "fractional_weight": 0.41666666666666663
+  },
+  {
+    "source": "他人的谈话与分享",
+    "behavior": "分享一个可用的方法",
+    "fractional_weight": 0.08333333333333333
+  },
+  {
+    "source": "无法判断",
+    "behavior": "把两件事联系起来",
+    "fractional_weight": 0.5
+  },
+  {
+    "source": "学术论文与研究",
+    "behavior": "读到了一段好文字",
+    "fractional_weight": 0.5
+  }
+]

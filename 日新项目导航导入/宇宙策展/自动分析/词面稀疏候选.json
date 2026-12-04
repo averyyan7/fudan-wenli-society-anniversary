@@ -1,0 +1,707 @@
+[
+  {
+    "id": "entry_022",
+    "mean_top5_lexical_similarity": 0.0528795157601632,
+    "text_chars": 160
+  },
+  {
+    "id": "entry_082",
+    "mean_top5_lexical_similarity": 0.05609187408323142,
+    "text_chars": 357
+  },
+  {
+    "id": "entry_029",
+    "mean_top5_lexical_similarity": 0.05630945827827323,
+    "text_chars": 274
+  },
+  {
+    "id": "entry_143",
+    "mean_top5_lexical_similarity": 0.05705708088239805,
+    "text_chars": 401
+  },
+  {
+    "id": "entry_034",
+    "mean_top5_lexical_similarity": 0.05832654783709157,
+    "text_chars": 575
+  },
+  {
+    "id": "entry_123",
+    "mean_top5_lexical_similarity": 0.058492416403548166,
+    "text_chars": 323
+  },
+  {
+    "id": "entry_046",
+    "mean_top5_lexical_similarity": 0.058681610002386905,
+    "text_chars": 187
+  },
+  {
+    "id": "entry_063",
+    "mean_top5_lexical_similarity": 0.05992921432196774,
+    "text_chars": 335
+  },
+  {
+    "id": "entry_054",
+    "mean_top5_lexical_similarity": 0.06008408216339913,
+    "text_chars": 388
+  },
+  {
+    "id": "entry_006",
+    "mean_top5_lexical_similarity": 0.06029014013763638,
+    "text_chars": 307
+  },
+  {
+    "id": "entry_021",
+    "mean_top5_lexical_similarity": 0.06104891746927023,
+    "text_chars": 332
+  },
+  {
+    "id": "entry_132",
+    "mean_top5_lexical_similarity": 0.06218666989250694,
+    "text_chars": 407
+  },
+  {
+    "id": "entry_098",
+    "mean_top5_lexical_similarity": 0.06252760842314507,
+    "text_chars": 441
+  },
+  {
+    "id": "entry_072",
+    "mean_top5_lexical_similarity": 0.06360851311732856,
+    "text_chars": 202
+  },
+  {
+    "id": "entry_087",
+    "mean_top5_lexical_similarity": 0.0637541830377071,
+    "text_chars": 247
+  },
+  {
+    "id": "entry_135",
+    "mean_top5_lexical_similarity": 0.0640293245053937,
+    "text_chars": 410
+  },
+  {
+    "id": "entry_096",
+    "mean_top5_lexical_similarity": 0.06477354370180169,
+    "text_chars": 150
+  },
+  {
+    "id": "entry_041",
+    "mean_top5_lexical_similarity": 0.06496403654628988,
+    "text_chars": 220
+  },
+  {
+    "id": "entry_126",
+    "mean_top5_lexical_similarity": 0.06605550386701128,
+    "text_chars": 520
+  },
+  {
+    "id": "entry_108",
+    "mean_top5_lexical_similarity": 0.0662145628550046,
+    "text_chars": 255
+  },
+  {
+    "id": "entry_047",
+    "mean_top5_lexical_similarity": 0.0666551674340993,
+    "text_chars": 495
+  },
+  {
+    "id": "entry_121",
+    "mean_top5_lexical_similarity": 0.06669592882655472,
+    "text_chars": 175
+  },
+  {
+    "id": "entry_148",
+    "mean_top5_lexical_similarity": 0.0668537868397752,
+    "text_chars": 547
+  },
+  {
+    "id": "entry_011",
+    "mean_top5_lexical_similarity": 0.06728382933272885,
+    "text_chars": 385
+  },
+  {
+    "id": "entry_089",
+    "mean_top5_lexical_similarity": 0.06879151810156772,
+    "text_chars": 575
+  },
+  {
+    "id": "entry_138",
+    "mean_top5_lexical_similarity": 0.06897438451151536,
+    "text_chars": 457
+  },
+  {
+    "id": "entry_142",
+    "mean_top5_lexical_similarity": 0.06919415221861025,
+    "text_chars": 651
+  },
+  {
+    "id": "entry_077",
+    "mean_top5_lexical_similarity": 0.0693203557315692,
+    "text_chars": 494
+  },
+  {
+    "id": "entry_012",
+    "mean_top5_lexical_similarity": 0.0697227039655032,
+    "text_chars": 403
+  },
+  {
+    "id": "entry_093",
+    "mean_top5_lexical_similarity": 0.06972702077832163,
+    "text_chars": 285
+  },
+  {
+    "id": "entry_095",
+    "mean_top5_lexical_similarity": 0.06989887874209909,
+    "text_chars": 363
+  },
+  {
+    "id": "entry_080",
+    "mean_top5_lexical_similarity": 0.07008994765150328,
+    "text_chars": 309
+  },
+  {
+    "id": "entry_079",
+    "mean_top5_lexical_similarity": 0.07066499398239741,
+    "text_chars": 358
+  },
+  {
+    "id": "entry_025",
+    "mean_top5_lexical_similarity": 0.07082613897961888,
+    "text_chars": 924
+  },
+  {
+    "id": "entry_020",
+    "mean_top5_lexical_similarity": 0.07089966886355595,
+    "text_chars": 414
+  },
+  {
+    "id": "entry_050",
+    "mean_top5_lexical_similarity": 0.07106066586574804,
+    "text_chars": 536
+  },
+  {
+    "id": "entry_069",
+    "mean_top5_lexical_similarity": 0.07158390660026256,
+    "text_chars": 396
+  },
+  {
+    "id": "entry_013",
+    "mean_top5_lexical_similarity": 0.07174856835077587,
+    "text_chars": 357
+  },
+  {
+    "id": "entry_141",
+    "mean_top5_lexical_similarity": 0.07226214010398463,
+    "text_chars": 498
+  },
+  {
+    "id": "entry_099",
+    "mean_top5_lexical_similarity": 0.07244030921263828,
+    "text_chars": 507
+  },
+  {
+    "id": "entry_086",
+    "mean_top5_lexical_similarity": 0.07340565061368776,
+    "text_chars": 426
+  },
+  {
+    "id": "entry_004",
+    "mean_top5_lexical_similarity": 0.07357050058801673,
+    "text_chars": 390
+  },
+  {
+    "id": "entry_144",
+    "mean_top5_lexical_similarity": 0.07376927396530422,
+    "text_chars": 453
+  },
+  {
+    "id": "entry_027",
+    "mean_top5_lexical_similarity": 0.07383287571639077,
+    "text_chars": 462
+  },
+  {
+    "id": "entry_051",
+    "mean_top5_lexical_similarity": 0.07421853459856301,
+    "text_chars": 562
+  },
+  {
+    "id": "entry_030",
+    "mean_top5_lexical_similarity": 0.07423554347696369,
+    "text_chars": 511
+  },
+  {
+    "id": "entry_009",
+    "mean_top5_lexical_similarity": 0.07442730563108393,
+    "text_chars": 600
+  },
+  {
+    "id": "entry_136",
+    "mean_top5_lexical_similarity": 0.07566364490517045,
+    "text_chars": 591
+  },
+  {
+    "id": "entry_131",
+    "mean_top5_lexical_similarity": 0.07646140174169222,
+    "text_chars": 601
+  },
+  {
+    "id": "entry_064",
+    "mean_top5_lexical_similarity": 0.0765220951227626,
+    "text_chars": 720
+  },
+  {
+    "id": "entry_002",
+    "mean_top5_lexical_similarity": 0.07654221482558501,
+    "text_chars": 716
+  },
+  {
+    "id": "entry_088",
+    "mean_top5_lexical_similarity": 0.07680836393189913,
+    "text_chars": 334
+  },
+  {
+    "id": "entry_115",
+    "mean_top5_lexical_similarity": 0.07748596621147534,
+    "text_chars": 466
+  },
+  {
+    "id": "entry_040",
+    "mean_top5_lexical_similarity": 0.07790693517919109,
+    "text_chars": 778
+  },
+  {
+    "id": "entry_133",
+    "mean_top5_lexical_similarity": 0.07794767296166114,
+    "text_chars": 703
+  },
+  {
+    "id": "entry_061",
+    "mean_top5_lexical_similarity": 0.07811418411856891,
+    "text_chars": 1069
+  },
+  {
+    "id": "entry_052",
+    "mean_top5_lexical_similarity": 0.07857011336956829,
+    "text_chars": 750
+  },
+  {
+    "id": "entry_067",
+    "mean_top5_lexical_similarity": 0.07861465404488822,
+    "text_chars": 525
+  },
+  {
+    "id": "entry_114",
+    "mean_top5_lexical_similarity": 0.07874181960765077,
+    "text_chars": 700
+  },
+  {
+    "id": "entry_017",
+    "mean_top5_lexical_similarity": 0.07906645591052913,
+    "text_chars": 568
+  },
+  {
+    "id": "entry_024",
+    "mean_top5_lexical_similarity": 0.07909267109353195,
+    "text_chars": 836
+  },
+  {
+    "id": "entry_059",
+    "mean_top5_lexical_similarity": 0.07929191404652892,
+    "text_chars": 1000
+  },
+  {
+    "id": "entry_122",
+    "mean_top5_lexical_similarity": 0.07982422639421087,
+    "text_chars": 821
+  },
+  {
+    "id": "entry_007",
+    "mean_top5_lexical_similarity": 0.08011515303868592,
+    "text_chars": 490
+  },
+  {
+    "id": "entry_130",
+    "mean_top5_lexical_similarity": 0.08033893262235065,
+    "text_chars": 697
+  },
+  {
+    "id": "entry_092",
+    "mean_top5_lexical_similarity": 0.08053356743561971,
+    "text_chars": 725
+  },
+  {
+    "id": "entry_005",
+    "mean_top5_lexical_similarity": 0.08078415495768682,
+    "text_chars": 831
+  },
+  {
+    "id": "entry_134",
+    "mean_top5_lexical_similarity": 0.08082009228797862,
+    "text_chars": 342
+  },
+  {
+    "id": "entry_094",
+    "mean_top5_lexical_similarity": 0.08135381197380344,
+    "text_chars": 256
+  },
+  {
+    "id": "entry_109",
+    "mean_top5_lexical_similarity": 0.08159430710414864,
+    "text_chars": 1855
+  },
+  {
+    "id": "entry_127",
+    "mean_top5_lexical_similarity": 0.08204036827626396,
+    "text_chars": 1612
+  },
+  {
+    "id": "entry_103",
+    "mean_top5_lexical_similarity": 0.08252166695995741,
+    "text_chars": 989
+  },
+  {
+    "id": "entry_084",
+    "mean_top5_lexical_similarity": 0.08263145062786256,
+    "text_chars": 542
+  },
+  {
+    "id": "entry_060",
+    "mean_top5_lexical_similarity": 0.08285396817847726,
+    "text_chars": 415
+  },
+  {
+    "id": "entry_090",
+    "mean_top5_lexical_similarity": 0.0831075353085519,
+    "text_chars": 862
+  },
+  {
+    "id": "entry_151",
+    "mean_top5_lexical_similarity": 0.08320987806418646,
+    "text_chars": 503
+  },
+  {
+    "id": "entry_065",
+    "mean_top5_lexical_similarity": 0.08376136921667232,
+    "text_chars": 945
+  },
+  {
+    "id": "entry_016",
+    "mean_top5_lexical_similarity": 0.08490116552421378,
+    "text_chars": 656
+  },
+  {
+    "id": "entry_112",
+    "mean_top5_lexical_similarity": 0.08499993598445524,
+    "text_chars": 1105
+  },
+  {
+    "id": "entry_139",
+    "mean_top5_lexical_similarity": 0.08561386347872782,
+    "text_chars": 316
+  },
+  {
+    "id": "entry_008",
+    "mean_top5_lexical_similarity": 0.0864567812309826,
+    "text_chars": 546
+  },
+  {
+    "id": "entry_068",
+    "mean_top5_lexical_similarity": 0.08654652303287161,
+    "text_chars": 1259
+  },
+  {
+    "id": "entry_015",
+    "mean_top5_lexical_similarity": 0.08663893349186418,
+    "text_chars": 825
+  },
+  {
+    "id": "entry_003",
+    "mean_top5_lexical_similarity": 0.08664895884509502,
+    "text_chars": 390
+  },
+  {
+    "id": "entry_124",
+    "mean_top5_lexical_similarity": 0.08669290913399574,
+    "text_chars": 1067
+  },
+  {
+    "id": "entry_018",
+    "mean_top5_lexical_similarity": 0.08688984265390452,
+    "text_chars": 647
+  },
+  {
+    "id": "entry_010",
+    "mean_top5_lexical_similarity": 0.0870224185608581,
+    "text_chars": 720
+  },
+  {
+    "id": "entry_035",
+    "mean_top5_lexical_similarity": 0.08718155190729357,
+    "text_chars": 552
+  },
+  {
+    "id": "entry_037",
+    "mean_top5_lexical_similarity": 0.08758771351002503,
+    "text_chars": 1141
+  },
+  {
+    "id": "entry_036",
+    "mean_top5_lexical_similarity": 0.08764042658855739,
+    "text_chars": 535
+  },
+  {
+    "id": "entry_048",
+    "mean_top5_lexical_similarity": 0.08904896634295532,
+    "text_chars": 860
+  },
+  {
+    "id": "entry_097",
+    "mean_top5_lexical_similarity": 0.08908570892530296,
+    "text_chars": 890
+  },
+  {
+    "id": "entry_023",
+    "mean_top5_lexical_similarity": 0.08926085251990437,
+    "text_chars": 1141
+  },
+  {
+    "id": "entry_057",
+    "mean_top5_lexical_similarity": 0.08960446973412348,
+    "text_chars": 1015
+  },
+  {
+    "id": "entry_100",
+    "mean_top5_lexical_similarity": 0.09017428109398226,
+    "text_chars": 875
+  },
+  {
+    "id": "entry_049",
+    "mean_top5_lexical_similarity": 0.09058841493460731,
+    "text_chars": 1013
+  },
+  {
+    "id": "entry_073",
+    "mean_top5_lexical_similarity": 0.09061041764993859,
+    "text_chars": 1031
+  },
+  {
+    "id": "entry_150",
+    "mean_top5_lexical_similarity": 0.090730040714329,
+    "text_chars": 887
+  },
+  {
+    "id": "entry_137",
+    "mean_top5_lexical_similarity": 0.09109151546453902,
+    "text_chars": 1214
+  },
+  {
+    "id": "entry_119",
+    "mean_top5_lexical_similarity": 0.09172181897075671,
+    "text_chars": 981
+  },
+  {
+    "id": "entry_039",
+    "mean_top5_lexical_similarity": 0.09242479930883174,
+    "text_chars": 780
+  },
+  {
+    "id": "entry_031",
+    "mean_top5_lexical_similarity": 0.09248787130502414,
+    "text_chars": 1189
+  },
+  {
+    "id": "entry_042",
+    "mean_top5_lexical_similarity": 0.09250818750510031,
+    "text_chars": 1076
+  },
+  {
+    "id": "entry_128",
+    "mean_top5_lexical_similarity": 0.09252351946088674,
+    "text_chars": 1042
+  },
+  {
+    "id": "entry_117",
+    "mean_top5_lexical_similarity": 0.09261725236479108,
+    "text_chars": 869
+  },
+  {
+    "id": "entry_053",
+    "mean_top5_lexical_similarity": 0.09286582459875954,
+    "text_chars": 820
+  },
+  {
+    "id": "entry_062",
+    "mean_top5_lexical_similarity": 0.09350350613837777,
+    "text_chars": 2153
+  },
+  {
+    "id": "entry_110",
+    "mean_top5_lexical_similarity": 0.09373831756518274,
+    "text_chars": 784
+  },
+  {
+    "id": "entry_001",
+    "mean_top5_lexical_similarity": 0.09452437396307309,
+    "text_chars": 997
+  },
+  {
+    "id": "entry_118",
+    "mean_top5_lexical_similarity": 0.09475018457007604,
+    "text_chars": 1043
+  },
+  {
+    "id": "entry_107",
+    "mean_top5_lexical_similarity": 0.09530468089184359,
+    "text_chars": 543
+  },
+  {
+    "id": "entry_014",
+    "mean_top5_lexical_similarity": 0.09671259637552711,
+    "text_chars": 1283
+  },
+  {
+    "id": "entry_083",
+    "mean_top5_lexical_similarity": 0.09850939059419506,
+    "text_chars": 983
+  },
+  {
+    "id": "entry_129",
+    "mean_top5_lexical_similarity": 0.09911920075322964,
+    "text_chars": 717
+  },
+  {
+    "id": "entry_085",
+    "mean_top5_lexical_similarity": 0.09918038093120556,
+    "text_chars": 1742
+  },
+  {
+    "id": "entry_102",
+    "mean_top5_lexical_similarity": 0.10028438802294519,
+    "text_chars": 417
+  },
+  {
+    "id": "entry_066",
+    "mean_top5_lexical_similarity": 0.10144857026432277,
+    "text_chars": 402
+  },
+  {
+    "id": "entry_078",
+    "mean_top5_lexical_similarity": 0.10192956316499413,
+    "text_chars": 3069
+  },
+  {
+    "id": "entry_058",
+    "mean_top5_lexical_similarity": 0.10233247166577264,
+    "text_chars": 1868
+  },
+  {
+    "id": "entry_120",
+    "mean_top5_lexical_similarity": 0.10347611940873178,
+    "text_chars": 804
+  },
+  {
+    "id": "entry_145",
+    "mean_top5_lexical_similarity": 0.10442377118476717,
+    "text_chars": 775
+  },
+  {
+    "id": "entry_075",
+    "mean_top5_lexical_similarity": 0.10536405690945938,
+    "text_chars": 909
+  },
+  {
+    "id": "entry_113",
+    "mean_top5_lexical_similarity": 0.10650630364531359,
+    "text_chars": 927
+  },
+  {
+    "id": "entry_038",
+    "mean_top5_lexical_similarity": 0.10655438687573723,
+    "text_chars": 935
+  },
+  {
+    "id": "entry_152",
+    "mean_top5_lexical_similarity": 0.10740223988074138,
+    "text_chars": 1934
+  },
+  {
+    "id": "entry_070",
+    "mean_top5_lexical_similarity": 0.10747213243797497,
+    "text_chars": 1765
+  },
+  {
+    "id": "entry_000",
+    "mean_top5_lexical_similarity": 0.1097267385739448,
+    "text_chars": 692
+  },
+  {
+    "id": "entry_043",
+    "mean_top5_lexical_similarity": 0.11154277940301811,
+    "text_chars": 874
+  },
+  {
+    "id": "entry_149",
+    "mean_top5_lexical_similarity": 0.11254873824005633,
+    "text_chars": 1433
+  },
+  {
+    "id": "entry_106",
+    "mean_top5_lexical_similarity": 0.11284253612192854,
+    "text_chars": 1347
+  },
+  {
+    "id": "entry_045",
+    "mean_top5_lexical_similarity": 0.11299811847665682,
+    "text_chars": 712
+  },
+  {
+    "id": "entry_033",
+    "mean_top5_lexical_similarity": 0.11318315446701319,
+    "text_chars": 1174
+  },
+  {
+    "id": "entry_105",
+    "mean_top5_lexical_similarity": 0.11384761202785021,
+    "text_chars": 1516
+  },
+  {
+    "id": "entry_026",
+    "mean_top5_lexical_similarity": 0.11432855018797346,
+    "text_chars": 1556
+  },
+  {
+    "id": "entry_074",
+    "mean_top5_lexical_similarity": 0.11836033918412145,
+    "text_chars": 1489
+  },
+  {
+    "id": "entry_116",
+    "mean_top5_lexical_similarity": 0.12212417711072407,
+    "text_chars": 1001
+  },
+  {
+    "id": "entry_055",
+    "mean_top5_lexical_similarity": 0.1246059857254644,
+    "text_chars": 1677
+  },
+  {
+    "id": "entry_091",
+    "mean_top5_lexical_similarity": 0.12473513706670274,
+    "text_chars": 2445
+  },
+  {
+    "id": "entry_056",
+    "mean_top5_lexical_similarity": 0.12647930111333336,
+    "text_chars": 3036
+  },
+  {
+    "id": "entry_076",
+    "mean_top5_lexical_similarity": 0.13218190369743174,
+    "text_chars": 1905
+  },
+  {
+    "id": "entry_125",
+    "mean_top5_lexical_similarity": 0.14189989677619042,
+    "text_chars": 2391
+  }
+]

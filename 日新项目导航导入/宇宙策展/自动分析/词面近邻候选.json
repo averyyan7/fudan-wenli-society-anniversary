@@ -1,0 +1,2168 @@
+[
+  {
+    "a": "entry_116",
+    "b": "entry_125",
+    "lexical_cosine": 0.16501124083114782,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_043",
+    "b": "entry_129",
+    "lexical_cosine": 0.15491320321019383,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_045",
+    "b": "entry_076",
+    "lexical_cosine": 0.1522121965121818,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_056",
+    "b": "entry_091",
+    "lexical_cosine": 0.15189715001682844,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_066",
+    "b": "entry_107",
+    "lexical_cosine": 0.1508215407641718,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_033",
+    "b": "entry_055",
+    "lexical_cosine": 0.15032840930575045,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_074",
+    "b": "entry_125",
+    "lexical_cosine": 0.1471649102229157,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_075",
+    "b": "entry_113",
+    "lexical_cosine": 0.14323982669737784,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_094",
+    "b": "entry_110",
+    "lexical_cosine": 0.1416225470226275,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_076",
+    "b": "entry_091",
+    "lexical_cosine": 0.14059599921966343,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_125",
+    "b": "entry_149",
+    "lexical_cosine": 0.13933910142954734,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_105",
+    "b": "entry_125",
+    "lexical_cosine": 0.13778298964715824,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_056",
+    "b": "entry_076",
+    "lexical_cosine": 0.13096880880120312,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_003",
+    "b": "entry_074",
+    "lexical_cosine": 0.1279176882209046,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_055",
+    "b": "entry_149",
+    "lexical_cosine": 0.12440823411069965,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_058",
+    "b": "entry_150",
+    "lexical_cosine": 0.12369759428240075,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_038",
+    "b": "entry_120",
+    "lexical_cosine": 0.12346244368742285,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_106",
+    "b": "entry_116",
+    "lexical_cosine": 0.12037592499426943,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_106",
+    "b": "entry_125",
+    "lexical_cosine": 0.12020124175018297,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_000",
+    "b": "entry_076",
+    "lexical_cosine": 0.11899625146523703,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_055",
+    "b": "entry_117",
+    "lexical_cosine": 0.11889028953583378,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_062",
+    "b": "entry_152",
+    "lexical_cosine": 0.11861311981623116,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_074",
+    "b": "entry_076",
+    "lexical_cosine": 0.11813626248887334,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_026",
+    "b": "entry_076",
+    "lexical_cosine": 0.11790648523712817,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_000",
+    "b": "entry_056",
+    "lexical_cosine": 0.11772600101492865,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_026",
+    "b": "entry_091",
+    "lexical_cosine": 0.11769353352268085,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_015",
+    "b": "entry_102",
+    "lexical_cosine": 0.11665820062578248,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_000",
+    "b": "entry_045",
+    "lexical_cosine": 0.11660708066303765,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_053",
+    "b": "entry_056",
+    "lexical_cosine": 0.1164227095383241,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_056",
+    "b": "entry_058",
+    "lexical_cosine": 0.1153818361953826,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_075",
+    "b": "entry_139",
+    "lexical_cosine": 0.11526157117792978,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_055",
+    "b": "entry_125",
+    "lexical_cosine": 0.11480959422300983,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_055",
+    "b": "entry_145",
+    "lexical_cosine": 0.11459340145202823,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_026",
+    "b": "entry_045",
+    "lexical_cosine": 0.1143009632706171,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_026",
+    "b": "entry_102",
+    "lexical_cosine": 0.11350253415388356,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_105",
+    "b": "entry_106",
+    "lexical_cosine": 0.11332126294907667,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_038",
+    "b": "entry_116",
+    "lexical_cosine": 0.1112267587965185,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_043",
+    "b": "entry_125",
+    "lexical_cosine": 0.1104909556178854,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_070",
+    "b": "entry_091",
+    "lexical_cosine": 0.11012457171669958,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_038",
+    "b": "entry_125",
+    "lexical_cosine": 0.10979221682303092,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_116",
+    "b": "entry_118",
+    "lexical_cosine": 0.10972195964196597,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_014",
+    "b": "entry_056",
+    "lexical_cosine": 0.10955115803670482,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_070",
+    "b": "entry_105",
+    "lexical_cosine": 0.10945634760524219,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_078",
+    "b": "entry_083",
+    "lexical_cosine": 0.10912650020093399,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_026",
+    "b": "entry_056",
+    "lexical_cosine": 0.10823923475555758,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_086",
+    "b": "entry_152",
+    "lexical_cosine": 0.10822084133758744,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_106",
+    "b": "entry_151",
+    "lexical_cosine": 0.10766074809615128,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_057",
+    "b": "entry_105",
+    "lexical_cosine": 0.1076017392960141,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_036",
+    "b": "entry_043",
+    "lexical_cosine": 0.10744077877118982,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_018",
+    "b": "entry_152",
+    "lexical_cosine": 0.10721101253823823,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_033",
+    "b": "entry_145",
+    "lexical_cosine": 0.10657412270642724,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_070",
+    "b": "entry_078",
+    "lexical_cosine": 0.10620309276675603,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_048",
+    "b": "entry_085",
+    "lexical_cosine": 0.10573764782402859,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_037",
+    "b": "entry_056",
+    "lexical_cosine": 0.10543575162827044,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_070",
+    "b": "entry_076",
+    "lexical_cosine": 0.1049599615753383,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_033",
+    "b": "entry_035",
+    "lexical_cosine": 0.10464797424714223,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_120",
+    "b": "entry_125",
+    "lexical_cosine": 0.10423244820119412,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_016",
+    "b": "entry_091",
+    "lexical_cosine": 0.10336443085764152,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_033",
+    "b": "entry_056",
+    "lexical_cosine": 0.10328954543398618,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_042",
+    "b": "entry_149",
+    "lexical_cosine": 0.10311823452570558,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_080",
+    "b": "entry_141",
+    "lexical_cosine": 0.1030942373545787,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_000",
+    "b": "entry_066",
+    "lexical_cosine": 0.10251559902333626,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_049",
+    "b": "entry_085",
+    "lexical_cosine": 0.10230062299475769,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_023",
+    "b": "entry_152",
+    "lexical_cosine": 0.10159827570865518,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_049",
+    "b": "entry_152",
+    "lexical_cosine": 0.10136795000299492,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_033",
+    "b": "entry_105",
+    "lexical_cosine": 0.10107572064175989,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_119",
+    "b": "entry_152",
+    "lexical_cosine": 0.10090085952605403,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_074",
+    "b": "entry_091",
+    "lexical_cosine": 0.1008311213715341,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_001",
+    "b": "entry_131",
+    "lexical_cosine": 0.1002435740382663,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_001",
+    "b": "entry_100",
+    "lexical_cosine": 0.10022821152482762,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_023",
+    "b": "entry_119",
+    "lexical_cosine": 0.09984969980991211,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_010",
+    "b": "entry_087",
+    "lexical_cosine": 0.09978678372029302,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_031",
+    "b": "entry_118",
+    "lexical_cosine": 0.0992144064628405,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_078",
+    "b": "entry_084",
+    "lexical_cosine": 0.09911486074960812,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_083",
+    "b": "entry_110",
+    "lexical_cosine": 0.09899966958543997,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_039",
+    "b": "entry_083",
+    "lexical_cosine": 0.09863137596815026,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_078",
+    "b": "entry_090",
+    "lexical_cosine": 0.09855797764192605,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_039",
+    "b": "entry_129",
+    "lexical_cosine": 0.0984167968257713,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_085",
+    "b": "entry_124",
+    "lexical_cosine": 0.09818808284065862,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_117",
+    "b": "entry_145",
+    "lexical_cosine": 0.0978535355546679,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_102",
+    "b": "entry_116",
+    "lexical_cosine": 0.09777655528210016,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_074",
+    "b": "entry_149",
+    "lexical_cosine": 0.0977517136163795,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_083",
+    "b": "entry_103",
+    "lexical_cosine": 0.09729966687950238,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_014",
+    "b": "entry_073",
+    "lexical_cosine": 0.0970690976500375,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_008",
+    "b": "entry_091",
+    "lexical_cosine": 0.09702294543284781,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_014",
+    "b": "entry_078",
+    "lexical_cosine": 0.09664538446574655,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_038",
+    "b": "entry_105",
+    "lexical_cosine": 0.09648009149164335,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_045",
+    "b": "entry_091",
+    "lexical_cosine": 0.09642656188550823,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_043",
+    "b": "entry_149",
+    "lexical_cosine": 0.09506067185417216,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_060",
+    "b": "entry_091",
+    "lexical_cosine": 0.09476179001061127,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_085",
+    "b": "entry_125",
+    "lexical_cosine": 0.09462326879459429,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_031",
+    "b": "entry_042",
+    "lexical_cosine": 0.09435471115887825,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_039",
+    "b": "entry_053",
+    "lexical_cosine": 0.09407737343200859,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_053",
+    "b": "entry_091",
+    "lexical_cosine": 0.09332723262617344,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_003",
+    "b": "entry_105",
+    "lexical_cosine": 0.09329878750976525,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_061",
+    "b": "entry_124",
+    "lexical_cosine": 0.09299972673899094,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_093",
+    "b": "entry_108",
+    "lexical_cosine": 0.09286054315925678,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_000",
+    "b": "entry_091",
+    "lexical_cosine": 0.09278876070318429,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_058",
+    "b": "entry_070",
+    "lexical_cosine": 0.09242538350097192,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_014",
+    "b": "entry_152",
+    "lexical_cosine": 0.09213292915105785,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_097",
+    "b": "entry_125",
+    "lexical_cosine": 0.09194427138416296,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_001",
+    "b": "entry_085",
+    "lexical_cosine": 0.09183106716415401,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_038",
+    "b": "entry_106",
+    "lexical_cosine": 0.09181042358007055,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_010",
+    "b": "entry_115",
+    "lexical_cosine": 0.09179139315937779,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_073",
+    "b": "entry_152",
+    "lexical_cosine": 0.0914811249072762,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_001",
+    "b": "entry_007",
+    "lexical_cosine": 0.09139709583794005,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_112",
+    "b": "entry_125",
+    "lexical_cosine": 0.0911400576540702,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_005",
+    "b": "entry_118",
+    "lexical_cosine": 0.09112977035581327,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_128",
+    "b": "entry_149",
+    "lexical_cosine": 0.09087536530159215,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_007",
+    "b": "entry_017",
+    "lexical_cosine": 0.09061238310378071,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_031",
+    "b": "entry_149",
+    "lexical_cosine": 0.09038080784034858,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_052",
+    "b": "entry_056",
+    "lexical_cosine": 0.09024917724735924,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_113",
+    "b": "entry_139",
+    "lexical_cosine": 0.09023758738277653,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_062",
+    "b": "entry_068",
+    "lexical_cosine": 0.09015471206342103,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_031",
+    "b": "entry_116",
+    "lexical_cosine": 0.0900932319534888,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_058",
+    "b": "entry_137",
+    "lexical_cosine": 0.08999485724729134,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_013",
+    "b": "entry_035",
+    "lexical_cosine": 0.08966773359538904,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_118",
+    "b": "entry_125",
+    "lexical_cosine": 0.08957009013831292,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_039",
+    "b": "entry_056",
+    "lexical_cosine": 0.08931397095096791,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_060",
+    "b": "entry_121",
+    "lexical_cosine": 0.08906042504658812,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_128",
+    "b": "entry_144",
+    "lexical_cosine": 0.08903956073880043,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_001",
+    "b": "entry_152",
+    "lexical_cosine": 0.08892192125017749,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_068",
+    "b": "entry_078",
+    "lexical_cosine": 0.08887279821657856,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_057",
+    "b": "entry_149",
+    "lexical_cosine": 0.08858470665051099,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_042",
+    "b": "entry_125",
+    "lexical_cosine": 0.088461213938842,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_031",
+    "b": "entry_057",
+    "lexical_cosine": 0.08839619910956459,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_014",
+    "b": "entry_070",
+    "lexical_cosine": 0.08816441257408879,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_018",
+    "b": "entry_067",
+    "lexical_cosine": 0.08786877898484113,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_048",
+    "b": "entry_119",
+    "lexical_cosine": 0.08736070318148084,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_062",
+    "b": "entry_091",
+    "lexical_cosine": 0.08712489710748562,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_003",
+    "b": "entry_125",
+    "lexical_cosine": 0.08688168202137964,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_037",
+    "b": "entry_058",
+    "lexical_cosine": 0.08668846591946981,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_042",
+    "b": "entry_137",
+    "lexical_cosine": 0.08652259534900286,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_073",
+    "b": "entry_078",
+    "lexical_cosine": 0.08640433456303401,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_068",
+    "b": "entry_105",
+    "lexical_cosine": 0.086308369418755,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_049",
+    "b": "entry_062",
+    "lexical_cosine": 0.08629907448361379,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_119",
+    "b": "entry_136",
+    "lexical_cosine": 0.08584309862445806,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_048",
+    "b": "entry_152",
+    "lexical_cosine": 0.08570805518929714,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_045",
+    "b": "entry_145",
+    "lexical_cosine": 0.08544379005193925,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_084",
+    "b": "entry_107",
+    "lexical_cosine": 0.08539782558513304,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_023",
+    "b": "entry_062",
+    "lexical_cosine": 0.08532572722113721,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_015",
+    "b": "entry_055",
+    "lexical_cosine": 0.08509696242624176,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_016",
+    "b": "entry_056",
+    "lexical_cosine": 0.08505730531773288,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_068",
+    "b": "entry_097",
+    "lexical_cosine": 0.08473155362767186,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_018",
+    "b": "entry_119",
+    "lexical_cosine": 0.08465473371187845,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_114",
+    "b": "entry_127",
+    "lexical_cosine": 0.08464887300986723,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_065",
+    "b": "entry_085",
+    "lexical_cosine": 0.08442784944361308,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_050",
+    "b": "entry_125",
+    "lexical_cosine": 0.08434775631724481,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_059",
+    "b": "entry_124",
+    "lexical_cosine": 0.08432582855557871,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_054",
+    "b": "entry_127",
+    "lexical_cosine": 0.08416940085980512,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_064",
+    "b": "entry_105",
+    "lexical_cosine": 0.0841307568842595,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_024",
+    "b": "entry_125",
+    "lexical_cosine": 0.08406582045769936,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_035",
+    "b": "entry_105",
+    "lexical_cosine": 0.08395386473024324,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_077",
+    "b": "entry_135",
+    "lexical_cosine": 0.08379516919339915,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_102",
+    "b": "entry_120",
+    "lexical_cosine": 0.08377604169124708,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_037",
+    "b": "entry_055",
+    "lexical_cosine": 0.08366063082765192,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_092",
+    "b": "entry_122",
+    "lexical_cosine": 0.08350019873857996,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_008",
+    "b": "entry_056",
+    "lexical_cosine": 0.08341713221811974,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_008",
+    "b": "entry_026",
+    "lexical_cosine": 0.08318847072368564,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_023",
+    "b": "entry_109",
+    "lexical_cosine": 0.08297163249439092,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_036",
+    "b": "entry_125",
+    "lexical_cosine": 0.08293477824964215,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_030",
+    "b": "entry_113",
+    "lexical_cosine": 0.08291882444998282,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_010",
+    "b": "entry_091",
+    "lexical_cosine": 0.08268864025894544,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_051",
+    "b": "entry_091",
+    "lexical_cosine": 0.082679815418029,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_068",
+    "b": "entry_085",
+    "lexical_cosine": 0.08266518183793159,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_002",
+    "b": "entry_058",
+    "lexical_cosine": 0.08260840652159819,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_002",
+    "b": "entry_055",
+    "lexical_cosine": 0.08247966961067266,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_060",
+    "b": "entry_085",
+    "lexical_cosine": 0.08234614979181484,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_018",
+    "b": "entry_085",
+    "lexical_cosine": 0.08228354669358184,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_052",
+    "b": "entry_095",
+    "lexical_cosine": 0.0822107593533189,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_024",
+    "b": "entry_105",
+    "lexical_cosine": 0.08217783955352512,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_004",
+    "b": "entry_152",
+    "lexical_cosine": 0.08195562714344495,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_049",
+    "b": "entry_119",
+    "lexical_cosine": 0.0818162834884445,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_099",
+    "b": "entry_115",
+    "lexical_cosine": 0.08174665426736222,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_037",
+    "b": "entry_039",
+    "lexical_cosine": 0.08168447936726062,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_066",
+    "b": "entry_076",
+    "lexical_cosine": 0.08158036712945099,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_051",
+    "b": "entry_107",
+    "lexical_cosine": 0.08140454675522771,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_133",
+    "b": "entry_152",
+    "lexical_cosine": 0.0813296911947008,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_040",
+    "b": "entry_050",
+    "lexical_cosine": 0.08117506178888959,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_048",
+    "b": "entry_049",
+    "lexical_cosine": 0.08115814370322573,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_004",
+    "b": "entry_040",
+    "lexical_cosine": 0.08093015665775312,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_005",
+    "b": "entry_015",
+    "lexical_cosine": 0.08087373498708522,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_027",
+    "b": "entry_092",
+    "lexical_cosine": 0.0807937623287178,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_067",
+    "b": "entry_152",
+    "lexical_cosine": 0.08066113726486032,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_097",
+    "b": "entry_152",
+    "lexical_cosine": 0.08061635078567879,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_035",
+    "b": "entry_042",
+    "lexical_cosine": 0.08060040680692498,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_088",
+    "b": "entry_114",
+    "lexical_cosine": 0.08058919612364177,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_100",
+    "b": "entry_124",
+    "lexical_cosine": 0.0804993554401647,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_037",
+    "b": "entry_100",
+    "lexical_cosine": 0.08046923980747235,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_117",
+    "b": "entry_150",
+    "lexical_cosine": 0.0804183245005481,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_053",
+    "b": "entry_083",
+    "lexical_cosine": 0.08033447496252968,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_088",
+    "b": "entry_150",
+    "lexical_cosine": 0.08033241965755664,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_073",
+    "b": "entry_075",
+    "lexical_cosine": 0.07989778096936188,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_079",
+    "b": "entry_152",
+    "lexical_cosine": 0.07989149186683338,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_009",
+    "b": "entry_076",
+    "lexical_cosine": 0.07971721295200385,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_005",
+    "b": "entry_116",
+    "lexical_cosine": 0.07957764857891535,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_086",
+    "b": "entry_119",
+    "lexical_cosine": 0.07957289617764737,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_012",
+    "b": "entry_026",
+    "lexical_cosine": 0.07952692795649166,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_017",
+    "b": "entry_078",
+    "lexical_cosine": 0.07947669464984963,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_122",
+    "b": "entry_125",
+    "lexical_cosine": 0.0794542976568316,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_016",
+    "b": "entry_076",
+    "lexical_cosine": 0.07928448468343474,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_005",
+    "b": "entry_149",
+    "lexical_cosine": 0.07916085236353615,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_059",
+    "b": "entry_065",
+    "lexical_cosine": 0.0790869126783747,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_064",
+    "b": "entry_112",
+    "lexical_cosine": 0.07902283050522615,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_024",
+    "b": "entry_055",
+    "lexical_cosine": 0.07880754542960865,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_008",
+    "b": "entry_045",
+    "lexical_cosine": 0.0787938558821508,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_065",
+    "b": "entry_091",
+    "lexical_cosine": 0.07874515973975468,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_015",
+    "b": "entry_125",
+    "lexical_cosine": 0.07862981169802172,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_064",
+    "b": "entry_106",
+    "lexical_cosine": 0.07851471571956509,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_007",
+    "b": "entry_052",
+    "lexical_cosine": 0.07849485833713671,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_090",
+    "b": "entry_105",
+    "lexical_cosine": 0.07842255527581225,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_040",
+    "b": "entry_056",
+    "lexical_cosine": 0.07839324151853011,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_059",
+    "b": "entry_106",
+    "lexical_cosine": 0.07837468465839365,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_067",
+    "b": "entry_068",
+    "lexical_cosine": 0.07825842788967122,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_025",
+    "b": "entry_031",
+    "lexical_cosine": 0.07802863121299175,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_109",
+    "b": "entry_125",
+    "lexical_cosine": 0.07801494942006507,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_047",
+    "b": "entry_056",
+    "lexical_cosine": 0.07788358357025234,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_030",
+    "b": "entry_085",
+    "lexical_cosine": 0.07768359645073677,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_017",
+    "b": "entry_133",
+    "lexical_cosine": 0.07752172435625107,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_016",
+    "b": "entry_053",
+    "lexical_cosine": 0.07725645863339105,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_057",
+    "b": "entry_060",
+    "lexical_cosine": 0.07708727329414511,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_035",
+    "b": "entry_091",
+    "lexical_cosine": 0.07703778015676832,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_024",
+    "b": "entry_092",
+    "lexical_cosine": 0.07703177983660868,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_025",
+    "b": "entry_149",
+    "lexical_cosine": 0.07664469534022926,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_023",
+    "b": "entry_055",
+    "lexical_cosine": 0.07655892736542641,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_072",
+    "b": "entry_096",
+    "lexical_cosine": 0.07630219708454655,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_009",
+    "b": "entry_091",
+    "lexical_cosine": 0.07619519075597916,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_036",
+    "b": "entry_055",
+    "lexical_cosine": 0.07599391138339937,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_090",
+    "b": "entry_109",
+    "lexical_cosine": 0.07589652865705133,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_059",
+    "b": "entry_068",
+    "lexical_cosine": 0.0756397493199753,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_040",
+    "b": "entry_125",
+    "lexical_cosine": 0.07558653788645811,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_136",
+    "b": "entry_152",
+    "lexical_cosine": 0.07549138655249366,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_009",
+    "b": "entry_125",
+    "lexical_cosine": 0.07541694523949155,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_020",
+    "b": "entry_125",
+    "lexical_cosine": 0.07521983829635528,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_017",
+    "b": "entry_038",
+    "lexical_cosine": 0.07521939040838371,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_061",
+    "b": "entry_070",
+    "lexical_cosine": 0.07507711918451006,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_051",
+    "b": "entry_056",
+    "lexical_cosine": 0.07497420836287558,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_010",
+    "b": "entry_069",
+    "lexical_cosine": 0.07489164452204083,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_020",
+    "b": "entry_106",
+    "lexical_cosine": 0.07476153998198429,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_064",
+    "b": "entry_125",
+    "lexical_cosine": 0.0746915434020595,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_095",
+    "b": "entry_125",
+    "lexical_cosine": 0.07461464999938452,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_020",
+    "b": "entry_031",
+    "lexical_cosine": 0.0744508600578089,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_004",
+    "b": "entry_097",
+    "lexical_cosine": 0.0740616831210436,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_027",
+    "b": "entry_149",
+    "lexical_cosine": 0.07405475348064525,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_013",
+    "b": "entry_117",
+    "lexical_cosine": 0.074034533712944,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_002",
+    "b": "entry_091",
+    "lexical_cosine": 0.07367466262618305,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_067",
+    "b": "entry_073",
+    "lexical_cosine": 0.07366240438010795,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_011",
+    "b": "entry_048",
+    "lexical_cosine": 0.07352678649237379,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_040",
+    "b": "entry_131",
+    "lexical_cosine": 0.07344967804432453,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_024",
+    "b": "entry_085",
+    "lexical_cosine": 0.0733803701902179,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_052",
+    "b": "entry_125",
+    "lexical_cosine": 0.07321269174929136,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_077",
+    "b": "entry_091",
+    "lexical_cosine": 0.073194947259664,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_005",
+    "b": "entry_125",
+    "lexical_cosine": 0.0731787685030841,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_012",
+    "b": "entry_132",
+    "lexical_cosine": 0.07302704923556111,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_036",
+    "b": "entry_127",
+    "lexical_cosine": 0.07272221523951546,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_017",
+    "b": "entry_068",
+    "lexical_cosine": 0.07250208703438049,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_041",
+    "b": "entry_138",
+    "lexical_cosine": 0.07243293070711038,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_018",
+    "b": "entry_136",
+    "lexical_cosine": 0.072431141340983,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_002",
+    "b": "entry_033",
+    "lexical_cosine": 0.0723628324381748,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_030",
+    "b": "entry_056",
+    "lexical_cosine": 0.07214222180336108,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_015",
+    "b": "entry_117",
+    "lexical_cosine": 0.07193595772218978,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_144",
+    "b": "entry_149",
+    "lexical_cosine": 0.07184159230413119,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_094",
+    "b": "entry_120",
+    "lexical_cosine": 0.07181328745366583,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_027",
+    "b": "entry_119",
+    "lexical_cosine": 0.07169570672255156,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_144",
+    "b": "entry_145",
+    "lexical_cosine": 0.07163499282826408,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_002",
+    "b": "entry_121",
+    "lexical_cosine": 0.07158550293129635,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_007",
+    "b": "entry_133",
+    "lexical_cosine": 0.07156776609832265,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_060",
+    "b": "entry_070",
+    "lexical_cosine": 0.071014202749227,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_027",
+    "b": "entry_055",
+    "lexical_cosine": 0.07098907312326423,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_012",
+    "b": "entry_036",
+    "lexical_cosine": 0.07088162014543781,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_030",
+    "b": "entry_075",
+    "lexical_cosine": 0.07059322170308677,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_009",
+    "b": "entry_074",
+    "lexical_cosine": 0.07055463668836706,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_009",
+    "b": "entry_149",
+    "lexical_cosine": 0.070252542519578,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_126",
+    "b": "entry_149",
+    "lexical_cosine": 0.06981743555302151,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_025",
+    "b": "entry_137",
+    "lexical_cosine": 0.06955363655963008,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_089",
+    "b": "entry_100",
+    "lexical_cosine": 0.0694331288472086,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_079",
+    "b": "entry_085",
+    "lexical_cosine": 0.06891701411691183,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_052",
+    "b": "entry_085",
+    "lexical_cosine": 0.06868308016073522,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_080",
+    "b": "entry_149",
+    "lexical_cosine": 0.06851180941947542,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_007",
+    "b": "entry_038",
+    "lexical_cosine": 0.0685036618162495,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_011",
+    "b": "entry_122",
+    "lexical_cosine": 0.06803599627848944,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_030",
+    "b": "entry_031",
+    "lexical_cosine": 0.06783985297765104,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_013",
+    "b": "entry_070",
+    "lexical_cosine": 0.06719017855159774,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_029",
+    "b": "entry_076",
+    "lexical_cosine": 0.06717909591458052,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_138",
+    "b": "entry_145",
+    "lexical_cosine": 0.06715395461134287,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_093",
+    "b": "entry_122",
+    "lexical_cosine": 0.06707824328721983,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_034",
+    "b": "entry_078",
+    "lexical_cosine": 0.066874631919734,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_063",
+    "b": "entry_067",
+    "lexical_cosine": 0.06676394103186231,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_051",
+    "b": "entry_088",
+    "lexical_cosine": 0.06653662521055606,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_064",
+    "b": "entry_074",
+    "lexical_cosine": 0.06625062910270271,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_041",
+    "b": "entry_043",
+    "lexical_cosine": 0.06618630764435804,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_093",
+    "b": "entry_150",
+    "lexical_cosine": 0.06603047046156177,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_095",
+    "b": "entry_112",
+    "lexical_cosine": 0.06602285358712878,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_094",
+    "b": "entry_128",
+    "lexical_cosine": 0.06594439187415266,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_069",
+    "b": "entry_089",
+    "lexical_cosine": 0.06589721706841267,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_072",
+    "b": "entry_078",
+    "lexical_cosine": 0.06586732109075667,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_025",
+    "b": "entry_042",
+    "lexical_cosine": 0.06570974245619648,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_004",
+    "b": "entry_119",
+    "lexical_cosine": 0.0656595696654148,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_089",
+    "b": "entry_129",
+    "lexical_cosine": 0.0656227154063093,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_051",
+    "b": "entry_144",
+    "lexical_cosine": 0.06549747724612666,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_020",
+    "b": "entry_120",
+    "lexical_cosine": 0.06545667341716638,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_011",
+    "b": "entry_038",
+    "lexical_cosine": 0.06538968714355711,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_004",
+    "b": "entry_018",
+    "lexical_cosine": 0.06524546635242719,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_050",
+    "b": "entry_085",
+    "lexical_cosine": 0.06513813037883841,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_011",
+    "b": "entry_105",
+    "lexical_cosine": 0.06500393237011927,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_047",
+    "b": "entry_065",
+    "lexical_cosine": 0.06498791497823778,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_013",
+    "b": "entry_145",
+    "lexical_cosine": 0.06480074552130721,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_047",
+    "b": "entry_053",
+    "lexical_cosine": 0.06461332899309796,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_020",
+    "b": "entry_036",
+    "lexical_cosine": 0.06460943256446484,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_047",
+    "b": "entry_075",
+    "lexical_cosine": 0.06435335458753522,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_025",
+    "b": "entry_152",
+    "lexical_cosine": 0.0641939893290468,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_003",
+    "b": "entry_102",
+    "lexical_cosine": 0.06411196161935567,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_069",
+    "b": "entry_084",
+    "lexical_cosine": 0.06394269922938942,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_012",
+    "b": "entry_106",
+    "lexical_cosine": 0.06389540983216882,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_072",
+    "b": "entry_142",
+    "lexical_cosine": 0.06388592452529714,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_098",
+    "b": "entry_122",
+    "lexical_cosine": 0.06387820653198217,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_006",
+    "b": "entry_035",
+    "lexical_cosine": 0.06367623996169107,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_141",
+    "b": "entry_150",
+    "lexical_cosine": 0.06362431694712253,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_021",
+    "b": "entry_050",
+    "lexical_cosine": 0.06345665107344095,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_095",
+    "b": "entry_128",
+    "lexical_cosine": 0.06340344360911711,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_095",
+    "b": "entry_115",
+    "lexical_cosine": 0.06324268716154612,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_072",
+    "b": "entry_079",
+    "lexical_cosine": 0.06317865596223486,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_013",
+    "b": "entry_151",
+    "lexical_cosine": 0.06304965037264132,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_041",
+    "b": "entry_132",
+    "lexical_cosine": 0.06291841899166183,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_034",
+    "b": "entry_109",
+    "lexical_cosine": 0.06255710372265898,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_021",
+    "b": "entry_022",
+    "lexical_cosine": 0.06228008477141328,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_041",
+    "b": "entry_148",
+    "lexical_cosine": 0.06174115546846769,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_047",
+    "b": "entry_058",
+    "lexical_cosine": 0.06143765504137315,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_021",
+    "b": "entry_035",
+    "lexical_cosine": 0.061349055694816065,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_012",
+    "b": "entry_038",
+    "lexical_cosine": 0.06128251265785661,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_050",
+    "b": "entry_112",
+    "lexical_cosine": 0.06118572977032646,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_003",
+    "b": "entry_058",
+    "lexical_cosine": 0.061034674854069874,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_094",
+    "b": "entry_144",
+    "lexical_cosine": 0.06006065414853263,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_021",
+    "b": "entry_062",
+    "lexical_cosine": 0.05985803749805148,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_022",
+    "b": "entry_038",
+    "lexical_cosine": 0.05960791484857145,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_087",
+    "b": "entry_129",
+    "lexical_cosine": 0.059226621310693665,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_034",
+    "b": "entry_090",
+    "lexical_cosine": 0.05845062066388633,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_006",
+    "b": "entry_080",
+    "lexical_cosine": 0.05837376875656408,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_021",
+    "b": "entry_124",
+    "lexical_cosine": 0.05830075830862936,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_046",
+    "b": "entry_116",
+    "lexical_cosine": 0.05813182044993307,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_135",
+    "b": "entry_150",
+    "lexical_cosine": 0.05756053112387652,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_029",
+    "b": "entry_109",
+    "lexical_cosine": 0.057275663218153236,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_006",
+    "b": "entry_055",
+    "lexical_cosine": 0.057246978703647006,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_006",
+    "b": "entry_079",
+    "lexical_cosine": 0.057074329608415006,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_029",
+    "b": "entry_074",
+    "lexical_cosine": 0.05666119833606946,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_046",
+    "b": "entry_056",
+    "lexical_cosine": 0.05612590663040194,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_029",
+    "b": "entry_058",
+    "lexical_cosine": 0.05585259703699598,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_063",
+    "b": "entry_134",
+    "lexical_cosine": 0.05488779197022906,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_046",
+    "b": "entry_073",
+    "lexical_cosine": 0.054295540798466456,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_087",
+    "b": "entry_103",
+    "lexical_cosine": 0.054069135424427116,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_082",
+    "b": "entry_083",
+    "lexical_cosine": 0.053959776224446115,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_022",
+    "b": "entry_031",
+    "lexical_cosine": 0.05323397768134301,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_054",
+    "b": "entry_085",
+    "lexical_cosine": 0.05315555140864173,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_087",
+    "b": "entry_089",
+    "lexical_cosine": 0.05291132191258211,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_034",
+    "b": "entry_058",
+    "lexical_cosine": 0.05258103634257784,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_034",
+    "b": "entry_085",
+    "lexical_cosine": 0.05116934653660069,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_022",
+    "b": "entry_037",
+    "lexical_cosine": 0.05065836495362225,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_072",
+    "b": "entry_085",
+    "lexical_cosine": 0.048808466923807574,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_054",
+    "b": "entry_073",
+    "lexical_cosine": 0.04665328025745695,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_029",
+    "b": "entry_122",
+    "lexical_cosine": 0.04457873688556699,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  },
+  {
+    "a": "entry_022",
+    "b": "entry_125",
+    "lexical_cosine": 0.03861723654586603,
+    "method": "本地字符TF-IDF召回，不是语义向量"
+  }
+]

@@ -1,0 +1,249 @@
+[
+  {
+    "id": "entry_009",
+    "source": "学术论文与研究",
+    "behavior": "发现了一个新东西",
+    "evidence": "有学者经过多组对照实验确定",
+    "raw_source_labels": [
+      "亲身经历与观察"
+    ],
+    "raw_behavior_labels": [
+      "发现了一个新东西",
+      "试着把一件事想明白",
+      "对某件事产生了疑问",
+      "想象事情还可以怎样"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_011",
+    "source": "亲身经历与观察",
+    "behavior": "想起了自己的一段经历",
+    "evidence": "自己最近培养起来的",
+    "raw_source_labels": [
+      "书籍与文学作品",
+      "影视、音乐与艺术"
+    ],
+    "raw_behavior_labels": [
+      "分享一个可用的方法"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_013",
+    "source": "课程与讲座",
+    "behavior": "想象事情还可以怎样",
+    "evidence": "智能媒介概论课上",
+    "raw_source_labels": [
+      "书籍与文学作品",
+      "新闻与社会事件",
+      "影视、音乐与艺术",
+      "课程与讲座"
+    ],
+    "raw_behavior_labels": [
+      "发现了一个新东西",
+      "对某件事产生了疑问",
+      "对习以为常的事情提出异议",
+      "想象事情还可以怎样"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_017",
+    "source": "书籍与文学作品",
+    "behavior": "对某件事产生了疑问",
+    "evidence": "这种“美”的公共性在哪里",
+    "raw_source_labels": [
+      "书籍与文学作品"
+    ],
+    "raw_behavior_labels": [
+      "试着把一件事想明白",
+      "对某件事产生了疑问",
+      "把两件事联系起来"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_021",
+    "source": "亲身经历与观察",
+    "behavior": "对某件事产生了疑问",
+    "evidence": "我们维权的边界如何合适",
+    "raw_source_labels": [
+      "亲身经历与观察"
+    ],
+    "raw_behavior_labels": [
+      "对某件事产生了疑问",
+      "对习以为常的事情提出异议"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_030",
+    "source": "书籍与文学作品",
+    "behavior": "把两件事联系起来",
+    "evidence": "我们的生活同样在各种制度和系统之下",
+    "raw_source_labels": [
+      "书籍与文学作品",
+      "影视、音乐与艺术"
+    ],
+    "raw_behavior_labels": [
+      "发现了一个新东西",
+      "读到了一段好文字"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_038",
+    "source": "亲身经历与观察",
+    "behavior": "对某件事产生了疑问",
+    "evidence": "我们有哪些能力会因此丢失",
+    "raw_source_labels": [
+      "书籍与文学作品",
+      "课程与讲座",
+      "亲身经历与观察",
+      "数字工具与AI对话"
+    ],
+    "raw_behavior_labels": [
+      "试着把一件事想明白",
+      "对某件事产生了疑问",
+      "想起了自己的一段经历",
+      "想象事情还可以怎样"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_050",
+    "source": "他人的谈话与分享",
+    "behavior": "把两件事联系起来",
+    "evidence": "我和一位创业二十多年的学长有过交流",
+    "raw_source_labels": [
+      "亲身经历与观察"
+    ],
+    "raw_behavior_labels": [
+      "试着把一件事想明白",
+      "把两件事联系起来",
+      "对习以为常的事情提出异议"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_057",
+    "source": "课程与讲座",
+    "behavior": "发现了一个新东西",
+    "evidence": "知识论课上了解到的",
+    "raw_source_labels": [
+      "课程与讲座"
+    ],
+    "raw_behavior_labels": [
+      "试着把一件事想明白",
+      "对某件事产生了疑问",
+      "对习以为常的事情提出异议"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_070",
+    "source": "亲身经历与观察",
+    "behavior": "对习以为常的事情提出异议",
+    "evidence": "借助社团活动的平台",
+    "raw_source_labels": [
+      "亲身经历与观察"
+    ],
+    "raw_behavior_labels": [
+      "发现了一个新东西",
+      "对某件事产生了疑问",
+      "看见了世界的某个角落"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_093",
+    "source": "数字工具与AI对话",
+    "behavior": "分享一个可用的方法",
+    "evidence": "好用的浏览器扩展",
+    "raw_source_labels": [
+      "影视、音乐与艺术",
+      "数字工具与AI对话"
+    ],
+    "raw_behavior_labels": [
+      "发现了一个新东西",
+      "想象事情还可以怎样",
+      "分享一个可用的方法"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_095",
+    "source": "书籍与文学作品",
+    "behavior": "想象事情还可以怎样",
+    "evidence": "家庭可以不与血缘或浪漫爱绑定",
+    "raw_source_labels": [
+      "书籍与文学作品",
+      "影视、音乐与艺术"
+    ],
+    "raw_behavior_labels": [
+      "对某件事产生了疑问",
+      "想象事情还可以怎样"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_101",
+    "source": "无法判断",
+    "behavior": "无法判断",
+    "evidence": "今天给大家分享一下",
+    "raw_source_labels": [
+      "无法判断"
+    ],
+    "raw_behavior_labels": [
+      "无法判断"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_109",
+    "source": "亲身经历与观察",
+    "behavior": "分享一个可用的方法",
+    "evidence": "个人的实习经历",
+    "raw_source_labels": [
+      "无法判断"
+    ],
+    "raw_behavior_labels": [
+      "发现了一个新东西",
+      "试着把一件事想明白",
+      "看见了世界的某个角落",
+      "分享一个可用的方法"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_117",
+    "source": "课程与讲座",
+    "behavior": "试着把一件事想明白",
+    "evidence": "华师大哲学系的一个讲座",
+    "raw_source_labels": [
+      "书籍与文学作品",
+      "课程与讲座",
+      "他人的谈话与分享"
+    ],
+    "raw_behavior_labels": [
+      "试着把一件事想明白",
+      "对习以为常的事情提出异议"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  },
+  {
+    "id": "entry_141",
+    "source": "亲身经历与观察",
+    "behavior": "把两件事联系起来",
+    "evidence": "教室里响起了热烈的掌声",
+    "raw_source_labels": [
+      "影视、音乐与艺术",
+      "课程与讲座"
+    ],
+    "raw_behavior_labels": [
+      "发现了一个新东西"
+    ],
+    "reviewer": "AI语境检查，非人工审核"
+  }
+]

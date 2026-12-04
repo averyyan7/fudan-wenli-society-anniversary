@@ -1,0 +1,62 @@
+[
+  {
+    "month": "2025-04",
+    "count": 3,
+    "cumulative": 3
+  },
+  {
+    "month": "2025-05",
+    "count": 7,
+    "cumulative": 10
+  },
+  {
+    "month": "2025-09",
+    "count": 4,
+    "cumulative": 14
+  },
+  {
+    "month": "2025-10",
+    "count": 29,
+    "cumulative": 43
+  },
+  {
+    "month": "2025-11",
+    "count": 2,
+    "cumulative": 45
+  },
+  {
+    "month": "2026-03",
+    "count": 2,
+    "cumulative": 47
+  },
+  {
+    "month": "2026-04",
+    "count": 27,
+    "cumulative": 74
+  },
+  {
+    "month": "2026-05",
+    "count": 20,
+    "cumulative": 94
+  },
+  {
+    "month": "2026-06",
+    "count": 7,
+    "cumulative": 101
+  },
+  {
+    "month": "2026-09",
+    "count": 7,
+    "cumulative": 108
+  },
+  {
+    "month": "2026-10",
+    "count": 28,
+    "cumulative": 136
+  },
+  {
+    "month": "2026-11",
+    "count": 14,
+    "cumulative": 150
+  }
+]

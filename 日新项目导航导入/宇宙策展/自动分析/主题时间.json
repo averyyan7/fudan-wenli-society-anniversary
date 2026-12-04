@@ -1,0 +1,317 @@
+[
+  {
+    "period": "2025春",
+    "theme": "把思考交给AI之后",
+    "count": 1,
+    "period_total": 10,
+    "share": 0.1
+  },
+  {
+    "period": "2025春",
+    "theme": "谁被制度看见，谁承担代价",
+    "count": 2,
+    "period_total": 10,
+    "share": 0.2
+  },
+  {
+    "period": "2025春",
+    "theme": "在故事里重新理解生活",
+    "count": 1,
+    "period_total": 10,
+    "share": 0.1
+  },
+  {
+    "period": "2025春",
+    "theme": "概念怎样帮助或困住我们",
+    "count": 1,
+    "period_total": 10,
+    "share": 0.1
+  },
+  {
+    "period": "2025春",
+    "theme": "全球南方与文明的相互观看",
+    "count": 2,
+    "period_total": 10,
+    "share": 0.2
+  },
+  {
+    "period": "2025春",
+    "theme": "画面、声音与日常空间",
+    "count": 0,
+    "period_total": 10,
+    "share": 0.0
+  },
+  {
+    "period": "2025春",
+    "theme": "游戏、网络人格与共同创作",
+    "count": 0,
+    "period_total": 10,
+    "share": 0.0
+  },
+  {
+    "period": "2025春",
+    "theme": "生命、材料与微小实验",
+    "count": 1,
+    "period_total": 10,
+    "share": 0.1
+  },
+  {
+    "period": "2025春",
+    "theme": "让学习与生活更可实践",
+    "count": 2,
+    "period_total": 10,
+    "share": 0.2
+  },
+  {
+    "period": "2025秋",
+    "theme": "把思考交给AI之后",
+    "count": 3,
+    "period_total": 35,
+    "share": 0.08571428571428572
+  },
+  {
+    "period": "2025秋",
+    "theme": "谁被制度看见，谁承担代价",
+    "count": 3,
+    "period_total": 35,
+    "share": 0.08571428571428572
+  },
+  {
+    "period": "2025秋",
+    "theme": "在故事里重新理解生活",
+    "count": 5,
+    "period_total": 35,
+    "share": 0.14285714285714285
+  },
+  {
+    "period": "2025秋",
+    "theme": "概念怎样帮助或困住我们",
+    "count": 7,
+    "period_total": 35,
+    "share": 0.2
+  },
+  {
+    "period": "2025秋",
+    "theme": "全球南方与文明的相互观看",
+    "count": 2,
+    "period_total": 35,
+    "share": 0.05714285714285714
+  },
+  {
+    "period": "2025秋",
+    "theme": "画面、声音与日常空间",
+    "count": 4,
+    "period_total": 35,
+    "share": 0.11428571428571428
+  },
+  {
+    "period": "2025秋",
+    "theme": "游戏、网络人格与共同创作",
+    "count": 2,
+    "period_total": 35,
+    "share": 0.05714285714285714
+  },
+  {
+    "period": "2025秋",
+    "theme": "生命、材料与微小实验",
+    "count": 0,
+    "period_total": 35,
+    "share": 0.0
+  },
+  {
+    "period": "2025秋",
+    "theme": "让学习与生活更可实践",
+    "count": 9,
+    "period_total": 35,
+    "share": 0.2571428571428571
+  },
+  {
+    "period": "2026春",
+    "theme": "把思考交给AI之后",
+    "count": 3,
+    "period_total": 56,
+    "share": 0.05357142857142857
+  },
+  {
+    "period": "2026春",
+    "theme": "谁被制度看见，谁承担代价",
+    "count": 10,
+    "period_total": 56,
+    "share": 0.17857142857142858
+  },
+  {
+    "period": "2026春",
+    "theme": "在故事里重新理解生活",
+    "count": 14,
+    "period_total": 56,
+    "share": 0.25
+  },
+  {
+    "period": "2026春",
+    "theme": "概念怎样帮助或困住我们",
+    "count": 5,
+    "period_total": 56,
+    "share": 0.08928571428571429
+  },
+  {
+    "period": "2026春",
+    "theme": "全球南方与文明的相互观看",
+    "count": 5,
+    "period_total": 56,
+    "share": 0.08928571428571429
+  },
+  {
+    "period": "2026春",
+    "theme": "画面、声音与日常空间",
+    "count": 7,
+    "period_total": 56,
+    "share": 0.125
+  },
+  {
+    "period": "2026春",
+    "theme": "游戏、网络人格与共同创作",
+    "count": 6,
+    "period_total": 56,
+    "share": 0.10714285714285714
+  },
+  {
+    "period": "2026春",
+    "theme": "生命、材料与微小实验",
+    "count": 2,
+    "period_total": 56,
+    "share": 0.03571428571428571
+  },
+  {
+    "period": "2026春",
+    "theme": "让学习与生活更可实践",
+    "count": 4,
+    "period_total": 56,
+    "share": 0.07142857142857142
+  },
+  {
+    "period": "2026秋",
+    "theme": "把思考交给AI之后",
+    "count": 9,
+    "period_total": 49,
+    "share": 0.1836734693877551
+  },
+  {
+    "period": "2026秋",
+    "theme": "谁被制度看见，谁承担代价",
+    "count": 8,
+    "period_total": 49,
+    "share": 0.16326530612244897
+  },
+  {
+    "period": "2026秋",
+    "theme": "在故事里重新理解生活",
+    "count": 4,
+    "period_total": 49,
+    "share": 0.08163265306122448
+  },
+  {
+    "period": "2026秋",
+    "theme": "概念怎样帮助或困住我们",
+    "count": 8,
+    "period_total": 49,
+    "share": 0.16326530612244897
+  },
+  {
+    "period": "2026秋",
+    "theme": "全球南方与文明的相互观看",
+    "count": 3,
+    "period_total": 49,
+    "share": 0.061224489795918366
+  },
+  {
+    "period": "2026秋",
+    "theme": "画面、声音与日常空间",
+    "count": 8,
+    "period_total": 49,
+    "share": 0.16326530612244897
+  },
+  {
+    "period": "2026秋",
+    "theme": "游戏、网络人格与共同创作",
+    "count": 2,
+    "period_total": 49,
+    "share": 0.04081632653061224
+  },
+  {
+    "period": "2026秋",
+    "theme": "生命、材料与微小实验",
+    "count": 2,
+    "period_total": 49,
+    "share": 0.04081632653061224
+  },
+  {
+    "period": "2026秋",
+    "theme": "让学习与生活更可实践",
+    "count": 5,
+    "period_total": 49,
+    "share": 0.10204081632653061
+  },
+  {
+    "period": "日期缺失",
+    "theme": "把思考交给AI之后",
+    "count": 0,
+    "period_total": 1,
+    "share": 0.0
+  },
+  {
+    "period": "日期缺失",
+    "theme": "谁被制度看见，谁承担代价",
+    "count": 0,
+    "period_total": 1,
+    "share": 0.0
+  },
+  {
+    "period": "日期缺失",
+    "theme": "在故事里重新理解生活",
+    "count": 1,
+    "period_total": 1,
+    "share": 1.0
+  },
+  {
+    "period": "日期缺失",
+    "theme": "概念怎样帮助或困住我们",
+    "count": 0,
+    "period_total": 1,
+    "share": 0.0
+  },
+  {
+    "period": "日期缺失",
+    "theme": "全球南方与文明的相互观看",
+    "count": 0,
+    "period_total": 1,
+    "share": 0.0
+  },
+  {
+    "period": "日期缺失",
+    "theme": "画面、声音与日常空间",
+    "count": 0,
+    "period_total": 1,
+    "share": 0.0
+  },
+  {
+    "period": "日期缺失",
+    "theme": "游戏、网络人格与共同创作",
+    "count": 0,
+    "period_total": 1,
+    "share": 0.0
+  },
+  {
+    "period": "日期缺失",
+    "theme": "生命、材料与微小实验",
+    "count": 0,
+    "period_total": 1,
+    "share": 0.0
+  },
+  {
+    "period": "日期缺失",
+    "theme": "让学习与生活更可实践",
+    "count": 0,
+    "period_total": 1,
+    "share": 0.0
+  }
+]
