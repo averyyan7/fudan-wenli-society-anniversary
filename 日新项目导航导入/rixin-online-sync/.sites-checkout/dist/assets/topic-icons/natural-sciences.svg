@@ -1,0 +1,16 @@
+<svg viewBox="-3 -3 30 30" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .orbits { transform-box: fill-box; transform-origin: center; animation: revolve 24s linear infinite; }
+    }
+    @keyframes revolve { to { transform: rotate(360deg); } }
+  </style>
+  <defs><path id="orbit" fill-rule="evenodd" d="M24 12a12 4.6 0 1 1-24 0 12 4.6 0 1 1 24 0Zm-1.15 0a10.85 3.45 0 1 0-21.7 0 10.85 3.45 0 1 0 21.7 0Z"/></defs>
+  <g class="orbits">
+    <use href="#orbit" fill="#ba8039" transform="rotate(62 12 12)"/>
+    <use href="#orbit" fill="#f2ac39" transform="rotate(-56 12 12)"/>
+    <use href="#orbit" fill="#ffe3a4" transform="rotate(3 12 12)"/>
+  </g>
+  <circle cx="12" cy="12" r="2.35" fill="#f2ac39"/>
+</svg>
+

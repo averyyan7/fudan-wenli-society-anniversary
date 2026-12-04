@@ -1,0 +1,8 @@
+<svg viewBox="-1 -1 26 26" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#d4eeeb" class="steam"><rect x="5.4" y=".3" width="1" height="3.6" rx=".5"/><rect x="9.5" y=".3" width="1" height="3.6" rx=".5"/><rect x="13.6" y=".3" width="1" height="3.6" rx=".5"/></g>
+  <path fill="#99d6d5" fill-rule="evenodd" d="M18 10h2.3c4.8 0 4.4 7-.4 7H16Zm.8 1.2-1.2 4.6H20c3.2 0 3.5-4.6.3-4.6Z"/>
+  <path fill="#42b1bb" d="M3 6h14a3 3 0 0 1 3 3.4A21 21 0 0 1 14.4 20H5.6A21 21 0 0 1 .05 9.4 3 3 0 0 1 3 6Z"/>
+  <ellipse fill="#335c64" cx="10" cy="8.1" rx="8.35" ry="1.35"/>
+  <rect fill="#99d6d5" x=".8" y="22" width="18.7" height="1" rx=".5"/>
+</svg>
+
