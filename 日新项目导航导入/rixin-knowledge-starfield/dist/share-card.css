@@ -1,0 +1,142 @@
+/* 日新星空分享卡片 — 基于参考 SVG (2)(3) 的定位关系还原 */
+@font-face {
+  font-family: 'Source Han Serif CN';
+  src: url('./fonts/SourceHanSerifCN-VF.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+@font-face {font-family:CardFangsong;src:local('STFangsong'),local('华文仿宋');font-weight:400;font-style:normal}
+.share-card {
+  --card-width: 810px;
+  --header-height: 510px;
+  --footer-height: 395px;
+  --card-min-height: 1500px;
+  --card-side: 77px;
+  --card-white: #f6f9ff;
+}
+.share-card, .share-card * {box-sizing: border-box}
+.share-card {
+  position: relative;
+  display: grid;
+  grid-template-rows: var(--header-height) minmax(595px, auto) var(--footer-height);
+  width: var(--card-width);
+  min-height: var(--card-min-height);
+  overflow: hidden;
+  isolation: isolate;
+  background: #6f96bd url('./assets/gradient.png') center center / 100% 100% no-repeat;
+  color: var(--card-white);
+  font-family: 'Source Han Serif CN','Noto Serif CJK SC','Source Han Serif SC','Songti SC','SimSun',serif;
+  font-weight: 300;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+.share-card__header {position:relative; min-height:var(--header-height)}
+.share-card__roof {
+  position:absolute;
+  top:-129px;
+  left:-227px;
+  width:1119px;
+  height:auto;
+  pointer-events:none;
+  user-select:none;
+}
+.share-card__intro {
+  position:absolute;
+  top:135px;
+  left:var(--card-side);
+  right:var(--card-side);
+  margin:0;
+  font-size:32px;
+  font-family: 'Source Han Serif CN','Noto Serif CJK SC','Songti SC','SimSun',serif;
+  font-weight:300;
+  line-height:1.44;
+  letter-spacing:0.3px;
+  text-wrap:pretty;
+  white-space:pre-line;
+}
+.share-card__title {
+  position:absolute;
+  top:238px;
+  left:var(--card-side);
+  right:55px;
+  margin:0;
+  color:#fff;
+  font-family: 'Source Han Serif CN','Noto Serif CJK SC','Songti SC','SimSun',serif;
+  font-size:60px;
+  font-weight:900;
+  line-height:1.2;
+  letter-spacing:1px;
+  overflow-wrap:anywhere;
+  text-wrap:balance;
+}
+.share-card__lead {
+  position:absolute;
+  left:var(--card-side);
+  bottom:60px;
+  margin:0;
+  font-family: 'Source Han Serif CN','Noto Serif CJK SC','Songti SC','SimSun',serif;
+  font-weight:300;
+  font-size:31px;
+  line-height:1.4;
+}
+.share-card__body {
+  padding:20px var(--card-side) 58px;
+  font-family:CardFangsong,'STFangsong','华文仿宋',serif;
+  font-weight:400;
+  font-size:32px;
+  letter-spacing:0.6px;
+  line-height:1.52;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  word-break:break-word;
+}
+.share-card__footer {position:relative;min-height:var(--footer-height)}
+.share-card__resurfaced {
+  position:absolute;
+  top:18px;
+  left:var(--card-side);
+  right:var(--card-side);
+  margin:0;
+  font-family: 'Source Han Serif CN','Noto Serif CJK SC','Songti SC','SimSun',serif;
+  font-weight:300;
+  font-size:31px;
+  line-height:1.45;
+  letter-spacing:0.2px;
+  white-space:pre-line;
+}
+.share-card__qr {
+  position:absolute;
+  width:145px;
+  height:145px;
+  left:92px;
+  bottom:107px;
+}
+.share-card__qr svg {display:block;width:100%;height:100%}
+.share-card__qr-label {
+  position:absolute;
+  left:263px;
+  right:45px;
+  bottom:116px;
+  margin:0;
+  color:#e8e8e8;
+  font-family: 'Source Han Serif CN','Noto Serif CJK SC','Songti SC','SimSun',serif;
+  font-weight:300;
+  font-size:29px;
+  line-height:1.5;
+  white-space:pre-line;
+}
+/* 长标题不裁剪：适量缩小标题字号，保持顶部和底部的锚点。 */
+.share-card[data-title-size='small'] .share-card__title {font-size:46px;line-height:1.18}
+.share-card[data-title-size='tiny'] .share-card__title {font-size:38px;line-height:1.18}
+.share-card[data-title-size='micro'] .share-card__title {font-size:33px;line-height:1.18}
+.share-card[data-length='long'] {--header-height:594px;--card-min-height:2250px;grid-template-rows:var(--header-height) minmax(1261px,auto) var(--footer-height)}
+.share-card[data-length='long'] .share-card__roof {top:-105px;left:-219px}
+.share-card[data-length='long'] .share-card__intro {top:159px}
+.share-card[data-length='long'] .share-card__title {top:262px}
+.share-card[data-length='long'] .share-card__lead {bottom:60px}
+@media (max-width:850px) {
+  /* 仅在独立预览页通过外层容器缩放，卡片内部仍以 810px 为坐标系 */
+  .share-card {flex:0 0 auto}
+}

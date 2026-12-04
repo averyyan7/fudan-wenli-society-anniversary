@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="歇山顶建筑斜视结构线稿">
+  <rect width="1200" height="760" fill="#f8f5ed"/>
+  <g fill="none" stroke="#334351" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Two-storey front and visible left-side volume. -->
+    <path d="M340 340 932 292 932 625 340 668Z" fill="#fbfaf5"/>
+    <path d="M215 300 340 340 340 668 215 616Z" fill="#eeeee8"/>
+    <path d="M340 502 932 458M215 457 340 502" stroke="#a5adb0" stroke-width="2"/>
+    <!-- Rear hipped roof: a separate plane behind the high ridge. -->
+    <path d="M350 140 790 103 964 257 932 292 790 146 350 184 259 311 210 297Z" fill="#e3e6e5"/>
+    <!-- Main front pitch ends at the triangular gable, rather than passing through it. -->
+    <path d="M350 140 790 103 930 286 Q934 302 959 297 L947 319 Q927 333 901 318 L397 365 Q364 377 341 356Z" fill="#e8ebea"/>
+    <!-- Gable at the left end of the raised ridge. -->
+    <path d="M350 140 288 285 400 347Z" fill="#faf9f2"/>
+    <path d="M288 285 400 347" stroke="#71808a" stroke-width="2"/>
+    <!-- Projecting hip/side roof wraps under the gable without crossing its face. -->
+    <path d="M288 285 400 347 341 356 Q303 359 265 341 Q224 331 188 315 Q214 324 238 303Z" fill="#d8dfdf"/>
+    <path d="M188 315 Q205 337 239 341 L282 354 341 356M341 356 Q367 373 397 365" stroke-width="6"/>
+    <path d="M350 140 790 103" stroke-width="8"/>
+    <path d="M350 140 288 285M350 140 400 347M790 103 930 286M790 103 964 257" stroke="#778791" stroke-width="2"/>
+    <path d="M450 131 495 356M525 125 570 348M600 119 646 340M675 113 721 333M750 107 796 324" stroke="#a8b4b8" stroke-width="1.5"/>
+    <!-- Two strong facade columns, with two shallower posts dividing the central window. -->
+    <path d="M485 354 485 655M778 329 778 636" stroke="#6d7f89" stroke-width="13"/>
+    <path d="M581 345 581 645M681 337 681 643" stroke="#adb8b7" stroke-width="6"/>
+    <path d="M365 393 464 385 464 468 365 476ZM501 382 563 377 563 461 501 466ZM598 374 663 368 663 453 598 459ZM698 366 760 360 760 446 698 451ZM796 358 903 348 903 433 796 443Z" stroke="#7f9199" stroke-width="3"/>
+    <path d="M415 389 415 471M532 380 532 464M631 371 631 456M728 364 728 449M850 352 850 438" stroke="#aab6b9" stroke-width="2"/>
+    <path d="M365 534 464 527 464 617 365 624ZM796 503 903 495 903 588 796 596Z" stroke="#7f9199"/>
+    <path d="M607 515 658 511 658 645 607 649Z" fill="#dfe5e3"/>
+    <path d="M366 666 932 625" stroke-width="7"/>
+    <!-- Four distinct treads leading to the central door. -->
+    <path d="M596 650 670 645 687 657 579 664Z" fill="#e6e8e2"/>
+    <path d="M579 664 687 657 707 672 562 680Z" fill="#e8eae4"/>
+    <path d="M562 680 707 672 727 689 544 697Z" fill="#e9ebe5"/>
+    <path d="M544 697 727 689 746 708 525 718Z" fill="#eeeee8"/>
+    <path d="M243 370 243 612M277 382 277 626" stroke="#8d9da3" stroke-width="3"/>
+    <path d="M228 410 264 424 264 488 228 475Z" stroke="#7f9199"/>
+  </g>
+  <g fill="#536873" font-family="sans-serif" font-size="17" letter-spacing="2">
+    <text x="60" y="66" font-size="24" fill="#334351">歇山顶建筑 · 斜视结构线稿</text>
+    <text x="62" y="94" font-size="14" letter-spacing="0">依据两张历史照片与标注，先确认体块及屋顶接缝</text>
+    <text x="805" y="83">一条主屋脊</text><text x="60" y="225">三角山墙</text>
+    <text x="49" y="383">旁出坡面与飞檐</text><text x="957" y="410">大窗与双主柱</text>
+    <text x="784" y="700">四级台阶</text>
+  </g>
+  <g stroke="#ac746c" stroke-width="1.5" fill="none" stroke-dasharray="5 5">
+    <path d="M815 88 712 112M160 226 290 270M212 380 265 330M954 417 857 435M779 694 708 688"/>
+  </g>
+</svg>
