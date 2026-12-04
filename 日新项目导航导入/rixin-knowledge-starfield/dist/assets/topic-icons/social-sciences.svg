@@ -1,0 +1,21 @@
+<svg viewBox="-3 -3 30 30" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .beam { transform-origin: 16px 6.65px; animation: balance 4.8s ease-in-out infinite; }
+    }
+    @keyframes balance {
+      0%, 100% { transform: rotate(0); }
+      25% { transform: rotate(-7deg); }
+      57% { transform: rotate(5deg); }
+    }
+  </style>
+  <path fill="#ffeccc" d="M11.45.4h1.1v9.9H16v1.1H8v-1.1h3.45Z"/>
+  <g class="beam">
+    <path fill="#ffeccc" d="M6 2.1h12v1.1H6Z"/>
+    <path fill="#e6b397" fill-rule="evenodd" d="M7 2.6h.8L10 7.8H5Zm.4 1.6L6.2 7.1h2.45ZM16.2 2.6h.8l2 5.2h-5Zm.4 1.6-1.25 2.9h2.45Z"/>
+    <path fill="#fb8244" d="M4.8 7.3H10a2.6 2.6 0 0 1-5.2 0Zm9.2 0h5.2a2.6 2.6 0 0 1-5.2 0Z"/>
+  </g>
+  <g fill="#ffeccc"><circle cx="4.5" cy="15" r="2.6"/><circle cx="19.5" cy="15" r="2.6"/><circle cx="12" cy="16.6" r="2.15"/></g>
+  <path fill="#fb8244" d="M0 24v-2.7a3 3 0 0 1 3-3h3a3 3 0 0 1 3 3V24Zm15 0v-2.7a3 3 0 0 1 3-3h3a3 3 0 0 1 3 3V24Z"/>
+  <path fill="#ffc097" d="M8.6 24v-1.9a2.7 2.7 0 0 1 2.7-2.7h1.4a2.7 2.7 0 0 1 2.7 2.7V24Z"/>
+</svg>

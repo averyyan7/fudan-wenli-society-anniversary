@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>建筑模型 · 庭院夜景</title>
+  <link rel="stylesheet" href="./twilight.css">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; color: #f8f5ee; }
+    #hall { display: block; width: 100vw; height: 100vh; cursor: grab; outline: none; }
+    #hall:active { cursor: grabbing; }
+    .toolbar { position: fixed; z-index: 2; top: 24px; left: 28px; right: 28px; display: flex; align-items: start; justify-content: space-between; gap: 20px; pointer-events: none; }
+    .toolbar > * { pointer-events: auto; }
+    .toolbar > div:first-child { text-shadow: 0 1px 3px #1f2635, 0 0 5px #1f2635; }
+    h1 { margin: 0 0 8px; font-size: 19px; font-weight: 600; letter-spacing: .08em; }
+    p { margin: 0; color: #f4f0e9; font-size: 13px; line-height: 1.6; }
+    button { padding: 9px 14px; color: #e7edf5; background: #172539; border: 1px solid rgba(255,255,255,.4); border-radius: 8px; cursor: pointer; font: inherit; white-space: nowrap; }
+    button:hover { background: #2b3d58; }
+    body.intro-mode .toolbar { display: none; }
+    body.embedded-intro { background: transparent; }
+    body.static-mode .toolbar { display: none; }
+    .views { display: flex; gap: 6px; flex-wrap: wrap; justify-content: end; }
+    .note { position: fixed; left: 28px; bottom: 24px; color: rgba(255,255,255,.78); font-size: 12px; pointer-events: none; }
+    @media (max-width: 640px) { .toolbar { top: 16px; left: 16px; right: 16px; } .note { left: 16px; bottom: 16px; } h1 { font-size: 16px; } }
+  </style>
+</head>
+<body class="twilight courtyard">
+  <canvas id="hall" aria-label="可旋转缩放的建筑模型"></canvas>
+  <div class="toolbar"><div><h1>建筑模型 · 庭院夜景</h1><p>拖拽旋转 · 滚轮缩放 · 右键拖动平移</p></div><div class="views"><button id="logo-view" type="button">标志视角</button><button id="reset-view" type="button">回到正面</button></div></div>
+
+  <script src="./vendor/three.min.js"></script>
+  <script src="./vendor/OrbitControls.js"></script>
+  <script>
+    const previewQuery = new URLSearchParams(location.search);
+    if (previewQuery.get('intro') === '1') {
+      document.body.classList.add('intro-mode');
+      if (window.parent !== window) document.body.classList.add('embedded-intro');
+    }
+    if (previewQuery.get('static') === '1') document.body.classList.add('static-mode');
+  </script>
+  <script src="./building-preview.js"></script>
+</body>
+</html>
+
+
