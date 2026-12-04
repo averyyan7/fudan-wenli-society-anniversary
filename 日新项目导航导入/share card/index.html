@@ -1,0 +1,30 @@
+<!doctype html><html lang='zh-CN'><head><meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>日新星空 | 分享卡片独立排版测试</title>
+<link rel='stylesheet' href='./share-card.css'>
+<style>
+body {margin:0;background:#111a29;color:#f0f4fc;font-family:system-ui,'Noto Sans CJK SC',sans-serif}
+.test-header {max-width:1240px;margin:0 auto;padding:35px 25px 30px}
+.test-header h1 {font-size:25px;margin:0 0 11px; font-weight:600}
+.test-header p {color:#b6c4d6;line-height:1.7;margin:0;font-size:14px}
+.test-tools {display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.test-tools label {font-size:14px}
+.test-tools select {background:#24364d;color:#f3f8ff;border:1px solid #51647a;padding:10px;border-radius:6px;font-size:14px}
+.test-details {font-size:12px;opacity:.75}
+.card-stage {display:flex;align-items:flex-start;justify-content:center;padding:22px 0 75px;overflow:auto}
+.card-scaler {width:810px;flex:0 0 auto;transform-origin:top center;}
+@media(max-width:880px){.card-stage{justify-content:flex-start;padding-left:12px}}
+</style>
+</head><body>
+<div class='test-header'><h1>日新星空 · 分享卡片排版预览</h1>
+<p>独立测试页，使用日新知识库中的真实条目。正文越长，只有中部正文区增长；屋檐、顶端信息及底部转发／二维码区保留边距。二维码指向日新知识库网站，可直接扫描。</p>
+<div class='test-tools'><label for='test-select'>选择真实文本测试：</label><select id='test-select'></select><span id='test-details' class='test-details'></span></div></div>
+<div class='card-stage'><div class='card-scaler' id='card-slot'></div></div>
+<script src='./samples.js'></script><script src='./share-card.js'></script>
+<script>
+const select=document.querySelector('#test-select'), slot=document.querySelector('#card-slot'),details=document.querySelector('#test-details');
+for (const item of window.shareCardSamples) {const o=document.createElement('option');o.value=item.id;o.textContent=item.label;select.append(o)}
+function show(id) {const entry=window.shareCardSamples.find(x=>x.id===id)||window.shareCardSamples[0];select.value=entry.id;slot.replaceChildren(createShareCard(entry)); details.textContent=`标题 ${entry.title.length} 字，正文 ${entry.content.length} 字，卡片 ${slot.firstElementChild.offsetHeight}px 高`;}
+select.addEventListener('change',()=>show(select.value));
+show(new URLSearchParams(location.search).get('sample')||'032');
+</script></body></html>
